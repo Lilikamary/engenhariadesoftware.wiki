@@ -28,8 +28,8 @@ Definição de funções e tarefas no projeto Vídeo Locadora.
 
 Funções no projeto: <br>
 Mônica (Product Owner) <br>
-Osmário (Scrum Master) <br>
+Rafaela (Scrum Master) <br>
+Osmário (Time) <br>
 Lilian (Time) <br>
-Rafaela (Time) <br>
 Leonardo (Time) <br>
 Rogério (Time) <br>
