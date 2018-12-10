@@ -22,6 +22,7 @@ Rogério Mangabeira Vicente de Aquino <br>
 
 **Decisões e Compromissos:**
 * Estudar metodologias para gerenciar o projeto;
+* Estudar a utilização da ferramenta Github;
 * Analisar o documento de requisitos do usuário;
 * Foi feito o documento de checklist do projeto com seus responsáveis;
 * Realizar estudo de frameworks para fazer as telas do sistema;
