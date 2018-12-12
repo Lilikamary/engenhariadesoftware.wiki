@@ -25,5 +25,4 @@ Rogério Mangabeira Vicente de Aquino <br>
 * Estudar a utilização da ferramenta Github;
 * Analisar o documento de requisitos do usuário;
 * Foi feito o documento de checklist do projeto com seus responsáveis;
-* Realizar estudo de frameworks para fazer as telas do sistema;
-* A equipe de desenvolvimento decidiu utilizar Java, pela familiaridade com a linguagem de programação.
+* Estudar ferramentas para desenvolver a aplicação.
