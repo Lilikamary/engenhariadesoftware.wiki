@@ -17,6 +17,6 @@ Rogério Mangabeira Vicente de Aquino <br>
 Criação do repositório e cadastramento de usuários.
 
 **Decisões e Compromissos:**
-* Repositório Github criado;
-* Usuários do projeto adicionados;
-* Criação do projeto Locadora de vídeo.
+* Criar repositório Github;
+* Adicionar usuários do projeto no Github;
+* Criar projeto Locadora de vídeo no Github.
