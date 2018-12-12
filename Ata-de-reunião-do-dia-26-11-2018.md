@@ -18,5 +18,5 @@ Criação do repositório e cadastramento de usuários.
 
 **Decisões e Compromissos:**
 * Criar repositório Github;
-* Adicionar usuários do projeto no Github;
+* Adicionar colaboradores do projeto no Github;
 * Criar projeto Locadora de vídeo no Github.
