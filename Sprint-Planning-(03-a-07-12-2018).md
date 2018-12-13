@@ -1,21 +1,15 @@
-Meta do sprint
-Story Points
-Sprint Backlog
+**Meta do sprint**
 
-FEITO
-Sincronizar o Netbeans com o GIT HUB (lilian)
-Criar Diagrama Lógico - BD (Mônica)
-Criar Diagrama de Entidade Relacionamento - BD (Mônica)
-Criar as HU (Histórias de Usuários) (Mônica)
-Criar Product backlog (funcionalidade e documentação) (rafaela)
-Atualizar o Hibernate e Glassfish junto ao Netbeans (Lilian)
-Excluir Projeto de Desenvolvimento do Repositório (Lilian)
-Fazer o Readme/inicial  (Osmario)
-Prototipar tela inicial (osmario)
-prototipar tela de Cadastro do cliente
-
-FAZENDO
-Fazer introdução do relatório final
-
-FAZER
-Fazer integração do github com heroke
+1. Sincronizar o Netbeans com o GIT HUB;
+2. Criar Diagrama Lógico - BD;
+3. Criar Diagrama de Entidade Relacionamento - BD;
+4. Criar as HU (Histórias de Usuários);
+5. Criar Product backlog (funcionalidade e documentação);
+6. Atualizar o Hibernate e Glassfish junto ao Netbeans;
+7. Excluir Projeto de Desenvolvimento do Repositório;
+8. Fazer o Readme/inicial;
+9. Prototipar tela inicial;
+10. Prototipar tela de Cadastro do cliente;
+11. Fazer documento de requisitos do projeto;
+12. Fazer introdução do relatório final;
+13. Fazer integração do github com heroke.
