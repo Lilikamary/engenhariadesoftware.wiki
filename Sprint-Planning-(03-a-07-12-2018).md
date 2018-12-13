@@ -11,5 +11,4 @@
 9. Prototipar tela inicial;
 10. Prototipar tela de Cadastro do cliente;
 11. Fazer documento de requisitos do projeto;
-12. Fazer introdução do relatório final;
-13. Fazer integração do github com heroke.
+12. Fazer introdução do relatório final.
