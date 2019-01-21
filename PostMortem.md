@@ -22,3 +22,23 @@ Prototipar telas do sistema. [ocsf];
 Fazer integração do Github com Heroku. [lmg];
 Fazer testes BDD das funcionalidades entregues [maos2]
 As lições aprendidas neste sprint teve varias fase a do planejamento e entendimento do projeto, as divisões das atividades, definições de papéis, cronograma para o projeto, dificuldade com as tecnologias para desenvolvimento do projeto, dificuldades para reuniões por causa distância e ferramenta que atendesse os requisitos e planejamento das sprint.
+
+
+Meta do sprint (24/12 a 28/12/18)
+
+Prototipar Tela Consulta
+Prototipar Tela Cadastro de Filmes
+Prototipar Tela Locação 
+Prototipar Tela Reservas
+Prototipar Tela Cadastro de Itens
+Prototipar Tela Cadastro Distribuidora
+Post Mortem - 1º e 2º Sprint
+
+Meta do sprint (07/01 a 11/01/19)
+
+Integrar o github com o heroku
+Create Desenvolvimento
+Corrigir a página de index do projeto para chamar apenas a JSF
+Estudar métricas para as tarefas da sprint
+
+
