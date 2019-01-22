@@ -1,6 +1,6 @@
 Postmortem do projeto: Resumo do que funcionou e do que não funcionou durante a execução do projeto, e planos para melhorar o que não funcionou, lições aprendidas, etc.
 
-No primeiro** Sprint no período 03/12 a 07/12 **teve as seguintes metas:
+**No primeiro Sprint no período 03/12 a 07/12** teve as seguintes metas:
 Leitura e compreensão do projeto, estudo sobre metodologias a serem utilizadas e divisão de tarefas e atribuição de responsáveis.
 
 Também foi planejadas as seguintes atividades e os seus responsáveis:
