@@ -16,7 +16,7 @@ Também foi planejadas as seguintes atividades e os seus responsáveis:
 * Criar documentação do projeto (Gerência de configuração e ambiente). [lnff,rmva];
 * Criar Tela inicial e Cadastro de Clientes (protótipo). [ocsf]
 
-Foi Especificado o período da próxima **sprint: 10/12 a 14/12 **com as seguintes metas:
+**Foi Especificado o período da próxima sprint: 10/12 a 14/12 com as seguintes metas:**
 * Lista de atividades previstas indicando o responsável
 * Criar apresentação do andamento do projeto ao cliente [lnff,rmva];
 * Atualizar documentação do projeto. [lnff,rmva];
