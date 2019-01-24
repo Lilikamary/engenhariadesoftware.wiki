@@ -1,15 +1,15 @@
-Meta do sprint
-# 
-Prototipar Tela Consulta
+### Meta do sprint (24/12 a 28/12/18)
+#
+* Prototipar Tela Consulta
 
-Prototipar Tela Cadastro de Filmes
+* Prototipar Tela Cadastro de Filmes
 
-Prototipar Tela Locação 
+* Prototipar Tela Locação 
 
-Prototipar Tela Reservas
+* Prototipar Tela Reservas
 
-Prototipar Tela Cadastro de Itens
+* Prototipar Tela Cadastro de Itens
 
-Prototipar Tela Cadastro Distribuidora
+* Prototipar Tela Cadastro Distribuidora
 
-Post Mortem - 1º e 2º Sprint
+* Atualizar o Post Mortem do sprint;[ocsf]
