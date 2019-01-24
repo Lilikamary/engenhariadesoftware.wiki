@@ -1,4 +1,4 @@
-No sprint (07/01 a 11/01/19) estavam planejadas as seguintes tarefas:
+### No sprint (07/01 a 11/01/19) estavam planejadas as seguintes tarefas:
 
 * Integrar o github com o heroku [lmg]
 
@@ -8,7 +8,9 @@ No sprint (07/01 a 11/01/19) estavam planejadas as seguintes tarefas:
 
 * Atualização do Post Mortem [ocsf]
 
-Para os próximo sprint ficou as seguintes iterações:
+### Todas Atividades do sprint foram realizadas
+
+### Para os próximo sprint ficou as seguintes iterações:
 
 * Configurar Deploy do Heroku [lmg]
 
@@ -24,4 +26,5 @@ Para os próximo sprint ficou as seguintes iterações:
 
 * Atualização do Post Mortem [ocsf]
 
-As lições aprendidas neste sprint foi a importância da aplicação de métricas para sprint em um projeto, e buscando colocar em prática no desenvolvimento deste projeto. Para facilitar o desenvolvimento do projeto houve a necessidade de Integrar o github com o heroku, sendo possível a comunicação e transferência dos dados para plataforma web.
+### As lições aprendidas 
+* Neste sprint foi a importância da aplicação de métricas para sprint em um projeto, e buscando colocar em prática no desenvolvimento deste projeto. Para facilitar o desenvolvimento do projeto houve a necessidade de Integrar o github com o heroku, sendo possível a comunicação e transferência dos dados para plataforma web.
