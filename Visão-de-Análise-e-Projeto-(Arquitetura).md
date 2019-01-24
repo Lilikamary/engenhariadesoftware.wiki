@@ -6,7 +6,7 @@ Análise e Projeto do sistema a ser desenvolvido:
 
 DER
 
-![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Diagramas%20Banco%20de%20Dados/DER.brM3)
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Diagramas%20Banco%20de%20Dados/DER2.brM3)
 
 Diagrama Lógico
 
