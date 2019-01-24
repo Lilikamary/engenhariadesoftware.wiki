@@ -12,10 +12,10 @@ Descrição das ferramentas e ambientes de desenvolvimento utilizados:
 -Bibliotecas
 ...
 
-- Repositórios de gerenciamento de versões e mudanças
+-Repositórios de gerenciamento de versões e mudanças
 ...
 
-- Servidores de implantação
+-Servidores de implantação
 ...
 
 
