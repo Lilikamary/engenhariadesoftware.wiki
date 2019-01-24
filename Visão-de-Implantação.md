@@ -4,7 +4,9 @@ Descrever o processo de implantação...
 
 ## -Um release notes com os erros, falhas e faltas conhecidos também é bem visto.
 
-- Site onde ele está implantado 
+Descrever um resumo dos erros ...
+
+## - Site onde ele está implantado 
 
 url..
 
