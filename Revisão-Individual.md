@@ -1,14 +1,12 @@
-# Revisão Individual: 
-
 - Lições aprendidas do ponto de vista individual dos membros do time em relação a execução do projeto em si.
 
 Membros:
 
-# -Rafaela Helena Santos [rhs] [Scrum Master]
+##  -Rafaela Helena Santos [rhs] [Scrum Master]
 
 Ponto de Vista: ...
 
--Rogério Mangabeira Vicente de Aquino [rmva] [Dev Team]
+##-Rogério Mangabeira Vicente de Aquino [rmva] [Dev Team]
 
 Ponto de Vista: ...
 
