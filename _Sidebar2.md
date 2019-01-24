@@ -35,3 +35,35 @@
 -[[24/12/2018] a [28/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem)
 
 -[[07/01/2018] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem)
+
+# 
+**RELATÓRIO FINAL**
+
+- Introdução
+
+- Gerência de Configuração e Ambiente
+
+- Características da aplicação
+
+- Visão de Análise e Projeto
+
+- Visão de Implantação
+
+- Visão de Uso
+
+- Revisão do Projeto
+
+- Revisão Individual
+
+# 
+**SISTEMA**
+
+- Códigos
+
+- Testes BDD
+
+- Teste TDD
+
+- Manual de Uso
+
+- Readme
