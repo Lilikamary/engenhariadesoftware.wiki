@@ -38,7 +38,7 @@
 
 * Prototipar tela inicial;[ocsf]
 
-* Prototipar tela de Cadastro do cliente;
+* Prototipar tela de Cadastro do cliente; [ocsf]
 
 * Fazer documento de requisitos do projeto; [rhs]
 
