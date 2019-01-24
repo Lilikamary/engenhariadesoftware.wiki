@@ -12,6 +12,8 @@
 
 * Atualizar documentação do projeto. [lnff,rmva];
 
+### Todas Atividades do sprint foram realizadas
+
 ### Para os próximo sprint ficou as seguintes iterações:
 
 * Integrar o github com o heroku [lmg]
