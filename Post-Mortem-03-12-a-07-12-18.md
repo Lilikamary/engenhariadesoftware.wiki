@@ -41,7 +41,7 @@
 * Fazer testes BDD das funcionalidades entregues [maos2]
 
 ### Lições Aprendidas:
-Com as tarefas definidas cada membro designado pode realizar sua atividade conforme programado. Também pode conhecer e utilizar ferramentas para desenvolver as atividades como brModelo para diagramação, configurar o ambiente de desenvolvimento e iniciar algumas documentação do projeto.
+* Com as tarefas definidas cada membro designado pode realizar sua atividade conforme programado. Também pode conhecer e utilizar ferramentas para desenvolver as atividades como brModelo para diagramação, configurar o ambiente de desenvolvimento e iniciar algumas documentação do projeto.
 
 
 
