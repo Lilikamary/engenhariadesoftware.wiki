@@ -1,4 +1,4 @@
-A Meta do sprint (07/01 a 11/01/19) teve as seguintes metas:
+No sprint (07/01 a 11/01/19) estavam planejadas as seguintes tarefas:
 
 * Integrar o github com o heroku [lmg]
 
