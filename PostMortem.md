@@ -16,6 +16,7 @@ Estudar a utilização da ferramenta gitHub; [Scrum Team];
 
 Estudar ferramentas para desenvolver a aplicação. [lmg];
 
+# 
 **No primeiro Sprint no período 03/12 a 07/12** teve as seguintes metas:
 
 Leitura e compreensão do projeto, estudo sobre metodologias a serem utilizadas e divisão de tarefas e atribuição de responsáveis.
@@ -33,6 +34,8 @@ Também foi planejadas as seguintes atividades e os seus responsáveis:
 * Criar documentação do projeto (Gerência de configuração e ambiente). [lnff,rmva];
 * Criar Tela inicial e Cadastro de Clientes (protótipo). [ocsf]
 
+# 
+
 **Foi Especificado o período da próxima sprint: 10/12 a 14/12 com as seguintes metas:**
 * Lista de atividades previstas indicando o responsável
 * Criar apresentação do andamento do projeto ao cliente [lnff,rmva];
@@ -43,6 +46,7 @@ Também foi planejadas as seguintes atividades e os seus responsáveis:
 
 As lições aprendidas neste sprint teve varias fase a do planejamento e entendimento do projeto, as divisões das atividades, definições de papéis, cronograma para o projeto, dificuldade com as tecnologias para desenvolvimento do projeto, dificuldades para reuniões por causa distância e ferramenta que atendesse os requisitos e planejamento das sprint.
 
+# 
 
 **A Meta do sprint (24/12 a 28/12/18)**, segue abaixo o que tava planejado para este sprint e assim foi realizado:
 
@@ -66,6 +70,7 @@ Para os próximo sprint ficou as seguintes iterações:
 * Atualização do Post Mortem [ocsf]
 * Desenvolvimento ou codificação [lmg]
 
+# 
 
 **A Meta do sprint (07/01 a 11/01/19)**, segue abaixo o que tava planejado para este sprint e assim foi realizado:
 
