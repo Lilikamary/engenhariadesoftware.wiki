@@ -24,6 +24,8 @@
 
 * Fazer introdução do relatório final.[rmva]
 
+* Atualizar o Post Mortem do sprint;[ocsf]
+
 ### Todas Atividades do sprint foram realizadas
 
 ### Programação para próxima iteração:
@@ -39,6 +41,8 @@
 * Fazer integração do Github com Heroku. [lmg];
 
 * Fazer testes BDD das funcionalidades entregues [maos2]
+
+* Atualizar o Post Mortem do sprint;[ocsf]
 
 ### Lições Aprendidas:
 * Com as tarefas definidas cada membro designado pode realizar sua atividade conforme programado. Também pode conhecer e utilizar ferramentas para desenvolver as atividades como brModelo para diagramação, configurar o ambiente de desenvolvimento e iniciar algumas documentação do projeto.
