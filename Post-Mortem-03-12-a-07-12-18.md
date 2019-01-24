@@ -1,27 +1,47 @@
-A Meta do sprint no período 03/12 a 07/12/18 teve as seguintes metas:
+### No sprint (03/12 a 07/12/18) estavam planejadas as seguintes tarefas:
 
-Leitura e compreensão do projeto, estudo sobre metodologias a serem utilizadas e divisão de tarefas e atribuição de responsáveis.
+* Sincronizar o Netbeans com o GIT HUB; [lmg]
 
-Também foi planejadas as seguintes atividades e os seus responsáveis:
+* Criar Diagrama Lógico - BD; [maos2]
 
-* Estudar sobre metodologias de gerenciamento e ferramentas para desenvolvimento de projetos. [Scrum Team];
+* Criar Diagrama de Entidade Relacionamento - BD; [maos2]
 
-* Criar Repositório compartilhado com Scrum Team. [Img];
+* Criar as HU (Histórias de Usuários); [maos2]
 
-* Documentar o checklist do projeto.[rhs].
+* Criar Product backlog (funcionalidade e documentação);[rhs]
 
-* Criar Documento product backlog. [maos2];
+* Atualizar o Hibernate e Glassfish junto ao Netbeans; [lmg]
 
-* Criar Readme/inicial [ocsf];
+* Excluir Projeto de Desenvolvimento do Repositório;[lmg]
 
-* Criar Diagrama de Entidade Relacionamento e Diagrama lógico [maos2];
+* Fazer o Readme/inicial; [ocsf]
 
-* Sincronização do Netbeans com o GIT HUB. [lmg];
+* Prototipar tela inicial;[ocsf]
 
-* Fazer atualização do Hibernate e Glassfish junto ao Netbeans. [lmg];
+* Prototipar tela de Cadastro do cliente;
 
-* Criar documentação do projeto (Introdução). [lnff,rmva];
+* Fazer documento de requisitos do projeto; [rhs]
 
-* Criar documentação do projeto (Gerência de configuração e ambiente). [lnff,rmva];
+* Fazer introdução do relatório final.[rmva]
 
-* Criar Tela inicial e Cadastro de Clientes (protótipo). [ocsf]
+### Todas Atividades do sprint foram realizadas
+
+### Programação para próxima iteração:
+
+* Lista de atividades previstas indicando o responsável [Dev Team]
+
+* Criar apresentação do andamento do projeto ao cliente [lnff,rmva];
+
+* Atualizar documentação do projeto. [lnff,rmva];
+
+* Prototipar telas do sistema. [ocsf];
+
+* Fazer integração do Github com Heroku. [lmg];
+
+* Fazer testes BDD das funcionalidades entregues [maos2]
+
+### Lições Aprendidas:
+
+
+
+
