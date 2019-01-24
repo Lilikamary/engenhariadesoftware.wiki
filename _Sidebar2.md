@@ -26,15 +26,15 @@
 # 
 **POST MORTEM**
 
--[[26/11/2018] a [30/11/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem)
+-[[26/11/2018] a [30/11/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem-26-11-a-30-11-18)
 
--[[03/12/2018] a [07/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem)
+-[[03/12/2018] a [07/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem-03-12-a-07-12-18)
 
--[[10/12/2018] a [14/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem)
+-[[10/12/2018] a [14/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem-10-12-a-14-12-18)
 
--[[24/12/2018] a [28/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem)
+-[[24/12/2018] a [28/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem-24-12-a-28-12-18)
 
--[[07/01/2018] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem)
+-[[07/01/2018] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem-07-01-a-11-01-19)
 
 # 
 **RELATÓRIO FINAL**
