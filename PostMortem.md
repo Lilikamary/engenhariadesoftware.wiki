@@ -57,4 +57,18 @@ Para os próximo sprint ficou as seguintes iterações:
 * Estudar métricas para as tarefas da sprint [Dev-team]
 * Atualização do Post Mortem [ocsf]
 
+Para os próximo sprint ficou as seguintes iterações:
 
+* Configurar Deploy do Heroku [lmg] 
+
+* Consultar Distribuidora [lmg]
+
+* Cadastrar Distribuidora [lmg]
+
+* Atualizar Distribuidora [lmg]
+
+* Alteração do Diagrama do Banco de Dados [maos2]
+
+* Fazer testes BDD das funcionalidades entregues [maos2]
+
+* Atualização do Post Mortem [ocsf]
