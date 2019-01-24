@@ -20,16 +20,31 @@
 
 ### Programação para próxima iteração:
 
-Sincronizar o Netbeans com o GIT HUB;
-Criar Diagrama Lógico - BD;
-Criar Diagrama de Entidade Relacionamento - BD;
-Criar as HU (Histórias de Usuários);
-Criar Product backlog (funcionalidade e documentação);
-Atualizar o Hibernate e Glassfish junto ao Netbeans;
-Excluir Projeto de Desenvolvimento do Repositório;
-Fazer o Readme/inicial;
-Prototipar tela inicial;
+Sincronizar o Netbeans com o GIT HUB; [lmg]
+
+Criar Diagrama Lógico - BD; [maos2]
+
+Criar Diagrama de Entidade Relacionamento - BD; [maos2]
+
+Criar as HU (Histórias de Usuários); [maos2]
+
+Criar Product backlog (funcionalidade e documentação);[rhs]
+
+Atualizar o Hibernate e Glassfish junto ao Netbeans; [lmg]
+
+Excluir Projeto de Desenvolvimento do Repositório;[lmg]
+
+Fazer o Readme/inicial; [ocsf]
+
+Prototipar tela inicial;[ocsf]
+
 Prototipar tela de Cadastro do cliente;
-Fazer documento de requisitos do projeto;
-Fazer introdução do relatório final.
+
+Fazer documento de requisitos do projeto; [rhs]
+
+Fazer introdução do relatório final.[rmva]
+
+### Lições Aprendidas:
+
+- A importância de criar um checklist do projeto para melhor visualização do trabalho, além de definir papéis no modelo de desenvolvimento adotado (Scrum). Pode observar o quanto ficar mais fácil gerenciar o projeto com a plataforma de controle de versão usando Git (Git Hub).
 
