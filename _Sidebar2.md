@@ -49,11 +49,11 @@
 
 - [Visão de Implantação](https://github.com/Lilikamary/engenhariadesoftware/wiki/Vis%C3%A3o-de-Implanta%C3%A7%C3%A3o)
 
-- Visão de Uso
+- [Visão de Uso](https://github.com/Lilikamary/engenhariadesoftware/wiki/Vis%C3%A3o-de-Uso)
 
-- Revisão do Projeto
+- [Revisão do Projeto](https://github.com/Lilikamary/engenhariadesoftware/wiki/Revis%C3%A3o-do-Projeto)
 
-- Revisão Individual
+- [Revisão Individual](https://github.com/Lilikamary/engenhariadesoftware/wiki/Revis%C3%A3o-Individual)
 
 # 
 **SISTEMA**
