@@ -44,6 +44,8 @@
 
 * Fazer introdução do relatório final.[rmva]
 
+* Atualizar o Post Mortem do sprint;[ocsf]
+
 ### Lições Aprendidas:
 
 - A importância de criar um checklist do projeto para melhor visualização do trabalho, além de definir papéis no modelo de desenvolvimento adotado (Scrum). Pode observar o quanto ficar mais fácil gerenciar o projeto com a plataforma de controle de versão usando Git (Git Hub).
