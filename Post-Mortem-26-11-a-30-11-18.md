@@ -16,7 +16,7 @@
 
 * Estudar ferramentas para desenvolver a aplicação. [lmg];
 
-###  Todas Atividades foram realizadas
+###  Todas Atividades do sprint foram realizadas
 
 ### Programação para próxima iteração:
 
