@@ -1,14 +1,27 @@
-**Meta do sprint**
+### Meta do sprint (03/12 a 07/12/19)
 
-1. Sincronizar o Netbeans com o GIT HUB;
-2. Criar Diagrama Lógico - BD;
-3. Criar Diagrama de Entidade Relacionamento - BD;
-4. Criar as HU (Histórias de Usuários);
-5. Criar Product backlog (funcionalidade e documentação);
-6. Atualizar o Hibernate e Glassfish junto ao Netbeans;
-7. Excluir Projeto de Desenvolvimento do Repositório;
-8. Fazer o Readme/inicial;
-9. Prototipar tela inicial;
-10. Prototipar tela de Cadastro do cliente;
-11. Fazer documento de requisitos do projeto;
-12. Fazer introdução do relatório final.
+* Sincronizar o Netbeans com o GIT HUB; [lmg]
+
+* Criar Diagrama Lógico - BD; [maos2]
+
+* Criar Diagrama de Entidade Relacionamento - BD; [maos2]
+
+* Criar as HU (Histórias de Usuários); [maos2]
+
+* Criar Product backlog (funcionalidade e documentação);[rhs]
+
+* Atualizar o Hibernate e Glassfish junto ao Netbeans; [lmg]
+
+* Excluir Projeto de Desenvolvimento do Repositório;[lmg]
+
+* Fazer o Readme/inicial; [ocsf]
+
+* Prototipar tela inicial;[ocsf]
+
+* Prototipar tela de Cadastro do cliente;
+
+* Fazer documento de requisitos do projeto; [rhs]
+
+* Fazer introdução do relatório final.[rmva]
+
+* Atualizar o Post Mortem do sprint;[ocsf]
