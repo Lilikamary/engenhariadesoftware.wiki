@@ -1,9 +1,9 @@
 ### Meta do sprint (07/01 a 11/01/19)
 # 
-* Integrar o github com o heroku
+* Integrar o github com o heroku [lmg]
 
-* Desenvolvimento e Codificação
+* Corrigir a página de index do projeto para chamar apenas a JSF [lmg]
 
-* Corrigir a página de index do projeto para chamar apenas a JSF
+* Estudar métricas para as tarefas da sprint [Dev-team]
 
-* Estudar métricas para as tarefas da sprint
+* Atualização do Post Mortem [ocsf]
