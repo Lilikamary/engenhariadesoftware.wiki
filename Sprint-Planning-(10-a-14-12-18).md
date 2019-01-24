@@ -35,4 +35,4 @@ Programação para próxima iteração:
 * Atualizar documentação do projeto. [lnff,rmva];
 
 ### As lições aprendidas 
-* Neste sprint foi utilização de protótipos é possível a identificação antecipada de erros e modificações, melhor visualização como será o sistema e identificação das funcionalidades, assim facilitando o entendimento dos desenvolvedores. Foi possível iniciar o processo de desenvolvimento e codificação dividindo por partes neste processo.
+* Neste sprint foi utilização de protótipos é possível a identificação antecipada de erros e modificações, melhor visualização como será o sistema e identificação das funcionalidades, assim facilitando o entendimento dos desenvolvedores. 
