@@ -41,7 +41,7 @@
 
 - [Introdução](https://github.com/Lilikamary/engenhariadesoftware/wiki/Introdu%C3%A7%C3%A3o)
 
-- Gerência de Configuração e Ambiente
+- [Gerência de Configuração e Ambiente](https://github.com/Lilikamary/engenhariadesoftware/wiki/Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o-e-Ambiente)
 
 - [Características da aplicação](https://github.com/Lilikamary/engenhariadesoftware/wiki/Caracter%C3%ADsticas-da-aplica%C3%A7%C3%A3o)
 
