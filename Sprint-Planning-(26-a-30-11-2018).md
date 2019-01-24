@@ -1,10 +1,17 @@
-**Meta do sprint**
+### Meta do sprint (26/11 a 30/11/18)
 
-1. Documentar o checklist do projeto com responsáveis;
-2. Analisar o documento de requisitos do usuário;
-3. Estudar metodologias para gerenciar o desenvolvimento do projeto;
-4. Criar projeto locadora de vídeo no github;
-5. Criar repositório no gitHub;
-6. Adicionar colaboradores no repositório github;
-7. Estudar a utilização da ferramenta gitHub;
-7. Estudar ferramentas para desenvolver a aplicação.
+* Documentar o checklist do projeto com responsáveis; [Scrum Team];
+
+* Analisar o documento de requisitos do usuário; [Scrum Team];
+
+* Estudar metodologias para gerenciar o desenvolvimento do projeto; [Scrum Team];
+
+* Criar projeto locadora de vídeo no github; [lmg];
+
+* Criar repositório no gitHub; [lmg];
+
+* Adicionar colaboradores no repositório github; [lmg];
+
+* Estudar a utilização da ferramenta gitHub; [Scrum Team];
+
+* Estudar ferramentas para desenvolver a aplicação. [lmg];
