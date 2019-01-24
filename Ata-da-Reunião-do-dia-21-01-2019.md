@@ -14,7 +14,7 @@ Rogério Mangabeira Vicente de Aquino
 
 Pauta:
 
-Planejamento dos próximos sprints;
-Revisão do andamento do projeto;
-Atribuições de novos atividades;
-Analise da codificação do sistema;
+* Planejamento dos próximo sprint;
+* Revisão do andamento do projeto;
+* Atribuições de novas atividades;
+* Acompanhamento da codificação do sistema;
