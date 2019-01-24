@@ -1,4 +1,4 @@
-A Meta do sprint (26/11 a 30/11/18) teve as seguintes metas:
+### A Meta do sprint (26/11 a 30/11/18) teve as seguintes metas:
 
 * Documentar o checklist do projeto com responsáveis; [Scrum Team];
 
@@ -15,3 +15,5 @@ A Meta do sprint (26/11 a 30/11/18) teve as seguintes metas:
 * Estudar a utilização da ferramenta gitHub; [Scrum Team];
 
 * Estudar ferramentas para desenvolver a aplicação. [lmg];
+
+###  Todas Atividades foram realizadas
