@@ -1,6 +1,16 @@
-Postmortem do projeto: Resumo do que funcionou e do que não funcionou durante a execução do projeto, e planos para melhorar o que não funcionou, lições aprendidas, etc.
+**A Meta do sprint (26/11 a 30/11/18)** teve as seguintes metas:
+
+Documentar o checklist do projeto com responsáveis;  [Scrum Team]; 
+Analisar o documento de requisitos do usuário;  [Scrum Team];
+Estudar metodologias para gerenciar o desenvolvimento do projeto;  [Scrum Team];
+Criar projeto locadora de vídeo no github; [lmg];
+Criar repositório no gitHub; [lmg];
+Adicionar colaboradores no repositório github; [lmg];
+Estudar a utilização da ferramenta gitHub; [Scrum Team];
+Estudar ferramentas para desenvolver a aplicação. [lmg];
 
 **No primeiro Sprint no período 03/12 a 07/12** teve as seguintes metas:
+
 Leitura e compreensão do projeto, estudo sobre metodologias a serem utilizadas e divisão de tarefas e atribuição de responsáveis.
 
 Também foi planejadas as seguintes atividades e os seus responsáveis:
