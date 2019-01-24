@@ -73,4 +73,4 @@ Para os próximo sprint ficou as seguintes iterações:
 
 * Atualização do Post Mortem [ocsf]
 
-As lições aprendidas neste sprint foi a importância da aplicação de métricas para sprint em um projeto, e buscando colocar em prática no desenvolvimento deste projeto. Para facilitar o desenvolvimento do projeto houve a necessidade de Integrar o github com o heroku, sendo possível a comunicação e tranferência dos dados para plataforma web.
+As lições aprendidas neste sprint foi a importância da aplicação de métricas para sprint em um projeto, e buscando colocar em prática no desenvolvimento deste projeto. Para facilitar o desenvolvimento do projeto houve a necessidade de Integrar o github com o heroku, sendo possível a comunicação e transferência dos dados para plataforma web.
