@@ -1,9 +1,13 @@
-Visão de Implantação: 
+## -Visão e instruções de implantação do sistema.
 
--Visão e instruções de implantação do sistema.
+Descrever o processo de implantação...
 
--Um release notes com os erros, falhas e faltas conhecidos também é bem visto.
+## -Um release notes com os erros, falhas e faltas conhecidos também é bem visto.
 
--Site onde ele está implantado 
+- Site onde ele está implantado 
 
--vídeo de demonstração promovendo o produto (youtube).
+url..
+
+## -vídeo de demonstração promovendo o produto (youtube).
+
+criar um video e fazer upload
