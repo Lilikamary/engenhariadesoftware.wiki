@@ -39,11 +39,11 @@
 # 
 **RELATÓRIO FINAL**
 
-- Introdução
+- [Introdução](https://github.com/Lilikamary/engenhariadesoftware/wiki/Introdu%C3%A7%C3%A3o)
 
 - Gerência de Configuração e Ambiente
 
-- Características da aplicação
+- [Características da aplicação](https://github.com/Lilikamary/engenhariadesoftware/wiki/Caracter%C3%ADsticas-da-aplica%C3%A7%C3%A3o)
 
 - Visão de Análise e Projeto
 
