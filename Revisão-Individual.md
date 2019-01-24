@@ -2,14 +2,28 @@ Revisão Individual:
 
 - Lições aprendidas do ponto de vista individual dos membros do time em relação a execução do projeto em si.
 
-Nome: Rafaela Helena Santos [rhs] [Scrum Master]
+Membros:
 
-Nome: Rogério Mangabeira Vicente de Aquino [rmva] [Dev Team]
+-Rafaela Helena Santos [rhs] [Scrum Master]
 
-Nome: Osmario de Carvalho Santos Filho Email: ocsf@cin.ufpe.br Papel: Dev Team
+Ponto de Vista: ...
 
-Nome: Mônica Auricélia Oliveira Santana Email: maos2@cin.ufpe.br Papel: Product Owner
+-Rogério Mangabeira Vicente de Aquino [rmva] [Dev Team]
 
-Nome: Lilian Maria Gonçalves Email: lmg@cin.ufpe.br Papel: Dev Team
+Ponto de Vista: ...
 
-Nome: Leonardo Navarro F. Freire Email: lnff@cin.ufpe.br Papel: Dev Team
+-Osmario de Carvalho Santos Filho [ocsf] [Dev Team]
+
+Ponto de Vista: ...
+
+-Mônica Auricélia Oliveira Santana [maos2] [Product Owner]
+
+Ponto de Vista: ...
+
+-Lilian Maria Gonçalves [lmg] [Dev Team]
+
+Ponto de Vista: ...
+
+Nome: Leonardo Navarro F. Freire [lnff] [Dev Team]
+
+Ponto de Vista: ...
