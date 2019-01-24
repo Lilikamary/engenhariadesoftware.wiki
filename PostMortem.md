@@ -17,7 +17,7 @@ Estudar a utilização da ferramenta gitHub; [Scrum Team];
 Estudar ferramentas para desenvolver a aplicação. [lmg];
 
 # 
-**No primeiro Sprint no período 03/12 a 07/12** teve as seguintes metas:
+**A Meta do sprint no período 03/12 a 07/12** teve as seguintes metas:
 
 Leitura e compreensão do projeto, estudo sobre metodologias a serem utilizadas e divisão de tarefas e atribuição de responsáveis.
 
@@ -36,7 +36,7 @@ Também foi planejadas as seguintes atividades e os seus responsáveis:
 
 # 
 
-**Foi Especificado o período da próxima sprint: 10/12 a 14/12 com as seguintes metas:**
+****A Meta do sprint: 10/12 a 14/12 com as seguintes metas:**
 * Lista de atividades previstas indicando o responsável
 * Criar apresentação do andamento do projeto ao cliente [lnff,rmva];
 * Atualizar documentação do projeto. [lnff,rmva];
@@ -48,7 +48,7 @@ As lições aprendidas neste sprint teve varias fase a do planejamento e entendi
 
 # 
 
-**A Meta do sprint (24/12 a 28/12/18)**, segue abaixo o que tava planejado para este sprint e assim foi realizado:
+**A Meta do sprint (24/12 a 28/12/18)** teve as seguintes metas:
 
 * Prototipar Tela Consulta [ocsf]
 * Prototipar Tela Cadastro de Filmes [ocsf]
@@ -72,7 +72,7 @@ Para os próximo sprint ficou as seguintes iterações:
 
 # 
 
-**A Meta do sprint (07/01 a 11/01/19)**, segue abaixo o que tava planejado para este sprint e assim foi realizado:
+**A Meta do sprint (07/01 a 11/01/19)** teve as seguintes metas:
 
 * Integrar o github com o heroku [lmg]
 * Corrigir a página de index do projeto para chamar apenas a JSF [lmg]
