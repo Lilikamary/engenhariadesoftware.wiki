@@ -10,7 +10,7 @@ Descrição das ferramentas e ambientes de desenvolvimento utilizados:
 
 -Banco de dados
 
-* Hibernate foi framework para o mapeamento objeto-relacional escrito na linguagem Java mais o banco de dados PostgreSQL.
+* Hibernate foi framework utilizado para fazer o mapeamento objeto-relacional escrito na linguagem Java mais o banco de dados PostgreSQL.
 
 -Bibliotecas
 
@@ -18,7 +18,7 @@ Descrição das ferramentas e ambientes de desenvolvimento utilizados:
 
 -Repositórios de gerenciamento de versões e mudanças
 
-* GitHub é uma plataforma de hospedagem de código-fonte com controle de versão usando o Git. Assim, permitindo que todos membros da equipe possa contribuir no projeto.
+* GitHub é uma plataforma de hospedagem de código-fonte  com controle de versão utilizada no desenvolvimento do projeto. Assim, permitindo que todos membros da equipe possa contribuir no projeto.
 
 -Servidores de implantação
 
