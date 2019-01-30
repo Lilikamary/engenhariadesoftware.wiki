@@ -1,21 +1,27 @@
 Descrição das ferramentas e ambientes de desenvolvimento utilizados:
 
 -Ferramentas de desenvolvimento
-...
+
+* Como ferramentas teve Netbeans, hibernate e etc...
 
 -Linguagem utilizada
-...
+
+* Java foi a linguagem que foi utilizada no desenvolvimento do projeto.
 
 -Banco de dados
-...
+
+* Hibernate foi framework para o mapeamento objeto-relacional escrito na linguagem Java mais o banco de dados PostgreSQL.
 
 -Bibliotecas
-...
+
+* Utilizadas bibliotecas para autenticação e etc..
 
 -Repositórios de gerenciamento de versões e mudanças
-...
+
+* GitHub é uma plataforma de hospedagem de código-fonte com controle de versão usando o Git. Permitindo que todos membros contribuam no projeto.
 
 -Servidores de implantação
-...
+
+* Foi Utilizado o ambiente computacional do Instituto Federal para hospedagem do sistema.
 
 
