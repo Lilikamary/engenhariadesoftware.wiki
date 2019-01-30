@@ -18,7 +18,7 @@ Descrição das ferramentas e ambientes de desenvolvimento utilizados:
 
 -Repositórios de gerenciamento de versões e mudanças
 
-* GitHub é uma plataforma de hospedagem de código-fonte com controle de versão usando o Git. Permitindo que todos membros contribuam no projeto.
+* GitHub é uma plataforma de hospedagem de código-fonte com controle de versão usando o Git. Assim, permitindo que todos membros da equipe possa contribuir no projeto.
 
 -Servidores de implantação
 
