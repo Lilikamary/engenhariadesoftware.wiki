@@ -2,7 +2,7 @@ Descrição das ferramentas e ambientes de desenvolvimento utilizados:
 
 -Ferramentas de desenvolvimento
 
-* Como ferramentas teve Netbeans, hibernate e etc...
+* Como ferramentas de desenvolvimento teve o Netbeans, hibernate e etc...
 
 -Linguagem utilizada
 
