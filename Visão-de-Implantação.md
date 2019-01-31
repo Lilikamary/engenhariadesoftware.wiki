@@ -1,10 +1,10 @@
 ## -Visão e instruções de implantação do sistema.
 
-Descrever o processo de implantação...
+Foi utilizado uma máquina virtual no servidor do Instituto Federal MT, descricao da maquina e serviços rodando... (FALTA)
 
-## -Um release notes com os erros, falhas e faltas conhecidos também é bem visto.
+## -Um release notes com os erros, falhas e etc.
 
-Descrever um resumo dos erros ...
+Tive problema com a plataforma Heroku, devido... , durante processo de desenvolvimento sugiram erros no sistema ....(FALTA)
 
 ## - Site onde ele está implantado 
 
