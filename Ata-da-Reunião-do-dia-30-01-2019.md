@@ -1,6 +1,6 @@
 Ata de reunião
-Data: 30/12/2018 
-Ferramenta de comunicação: Hangout e WhatsApp 
+Data: 30/01/2019
+Ferramenta de comunicação: WhatsApp 
 Horário de Início: 13:30hs (Horário de Brasília) 
 Horário de Término: 14:30hs (Horário de Brasília) 
 
