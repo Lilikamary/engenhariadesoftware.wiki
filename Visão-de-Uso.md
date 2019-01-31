@@ -37,7 +37,7 @@ O sistema e o cliente deverá informar ou fornecer as informações:
 
 ### Para efetuar Locação ou Devolução
 
-* Passos >> Cadastros >> Manter Reserva
+* Passos >> Cadastros >> Manter Locação
 
 O sistema deverá buscar ou fornecer as informações:
 
