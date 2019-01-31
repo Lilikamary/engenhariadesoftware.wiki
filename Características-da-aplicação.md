@@ -1,6 +1,4 @@
-Características da aplicação ### 
-
-O Software tem como funcionalidade:
+### O Software tem como funcionalidade:
 
 * Realizar cadastros de clientes
 
