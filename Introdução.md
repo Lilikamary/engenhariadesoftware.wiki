@@ -1,5 +1,3 @@
-INTRODUÇÃO
-
 O uso das tecnologias digitais tornam-se cada vez mais comuns no dia a dia das pessoas, logo as empresas sentem necessidade de atualizar-se para se manter inseridas no mercado cada vez mais competitivo, para acompanhar essa tendência a vídeo locadora Imperial percebeu a necessidade de informatização dos seus processos, sendo importante o desenvolvimento de um sistema com a implantação numa plataforma web e que ficasse disponível 24 horas por dia aos seus clientes. Disponibilizando rotinas como cadastro de clientes, reservas, locações, disponibilidade de catálogos. Com isso a vídeo locadora imperial passa a ter mais agilidade nas suas atividades, um maior controle sobre seus ativos e disponibilidade das informações.
 
  Para o desenvolvimento deste sistema deverão seguir as técnicas de engenharia de software (documentação, análise, projeto, implementação e implantação), sendo apresentado informações do andamento das etapas aos seus stakeholders, reduzindo os riscos e aumentando a satisfação do cliente.
