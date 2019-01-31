@@ -1,6 +1,6 @@
-### * Para efetuar o Cadastro de Clientes (Titular e Dependente)
+### Para efetuar o Cadastro de Clientes (Titular e Dependente)
 
-Passos >> Cadastros >> Manter Clientes
+* Passos >> Cadastros >> Manter Clientes
 
 O Cliente Titular deverá informar ou fornecer as informações:
 
