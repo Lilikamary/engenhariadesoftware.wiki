@@ -1,6 +1,5 @@
 - Elicitação das características da aplicação (FALTA FAZER)
 
-- Diferenciais (FALTA FAZER)
 
 ### O Software tem como funcionalidade:
 
@@ -39,3 +38,7 @@ O sistema permite gerar relatórios gerenciais para acompanhamento dos clientes 
 * Realizar consultas 
 
 O usuário do sistema poderá efetuar consultar dos cadastros, locações, movimentações financeiras e entre outras informações.
+
+### Diferenciais:
+
+* Software desenvolvido com tecnologia de aplicações Web e possuindo uma customização da aplicação com base nos requisitos do cliente, que facilita a usabilidade e recursos otimizados para ganhar performance.
