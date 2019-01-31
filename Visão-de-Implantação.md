@@ -12,4 +12,4 @@ http://svnproen.ifmt.edu.br:8080/vimperial/
 
 ## -vídeo de demonstração promovendo o produto (youtube).
 
-Segue Link para assistir o vídeo demonstrativo: https://youtu.be/QgAAKYpXJVQ
+Segue Link para assistir o vídeo demonstrativo: https://youtu.be/QgAAKYpXJVQ (modelo)
