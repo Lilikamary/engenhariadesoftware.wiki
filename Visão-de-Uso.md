@@ -1,4 +1,4 @@
-* Para efetuar o Cadastro de Clientes (Titular e Dependente)### 
+### * Para efetuar o Cadastro de Clientes (Titular e Dependente)
 
 Passos >> Cadastros >> Manter Clientes
 
