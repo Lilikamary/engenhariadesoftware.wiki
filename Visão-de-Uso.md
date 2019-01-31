@@ -1,5 +1,3 @@
-- Guia de uso da solução do ponto de vista de todos os stakeholders identificados (FALTA)
-
 * Para efetuar o Cadastro de Clientes (Titular e Dependente)
 
 Passos >> Cadastros >> Manter Clientes
