@@ -1,8 +1,8 @@
 Análise e Projeto do sistema a ser desenvolvido:
 
-- especificações de casos de uso (para os mais 15% mais complexos) 
+- especificações de casos de uso (para os mais 15% mais complexos). (FALTA FAZER)
 
-- diagramas para apoiar o projeto.
+Segue abaixo os diagramas para apoiar o projeto:
 
 DER
 
