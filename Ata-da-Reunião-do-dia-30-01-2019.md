@@ -1,8 +1,8 @@
-Ata de reunião
-Data: 30/01/2019
-Ferramenta de comunicação: WhatsApp 
-Horário de Início: 13:30hs (Horário de Brasília) 
-Horário de Término: 14:30hs (Horário de Brasília) 
+### Ata de reunião
+Data: 30/01/2019<br>
+Ferramenta de comunicação: WhatsApp <br>
+Horário de Início: 13:30hs (Horário de Brasília) <br>
+Horário de Término: 14:30hs (Horário de Brasília) <br>
 
 Participantes:
 Leonardo Navarro Fernandes Freire 
