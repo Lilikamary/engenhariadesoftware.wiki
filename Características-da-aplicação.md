@@ -1,3 +1,7 @@
+- Elicitação das características da aplicação (FALTA FAZER)
+
+- Diferenciais (FALTA FAZER)
+
 ### O Software tem como funcionalidade:
 
 * Realizar cadastros de clientes
