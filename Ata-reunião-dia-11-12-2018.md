@@ -14,7 +14,7 @@ Rafaela Helena Santos <br>
 Rogério Mangabeira Vicente de Aquino <br>
 
 **Pauta:**
-Definição de funções e tarefas no projeto Vídeo Locadora.
+Acompanhamento do sprint do projeto Vídeo Locadora.
 
 **Decisões e Compromissos:**
 
