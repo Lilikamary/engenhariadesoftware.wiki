@@ -17,8 +17,11 @@ Pauta: Ajustes, Levantamento e alinhamento no andamento do projeto.
 Decisões e Compromissos:
 
 Discutiu-se quais pendências do projeto e quais atividades para o próximo sprint.
+
 Levantamento das revisões das documentações
+
 Acompanhamento do desenvolvimento ou codificação do projeto
+
 Foram definidos Prazos para atividades
 
 
