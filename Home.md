@@ -4,7 +4,8 @@ Disciplina de Engenharia de Software do CIN - MPROF
 # 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/telawiki.png)
 
-Especificaçõs dos membros da Equipe
+
+Especificaçõs dos membros da Equipe:
 # 
 Nome: Rafaela Helena Santos Email: rhs@cin.ufpe.br Papel: Scrum Master
 
