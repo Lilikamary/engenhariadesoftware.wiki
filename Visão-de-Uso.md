@@ -17,7 +17,7 @@ Para os dependente serão necessários:
 
 * Passos >> Cadastros >> Manter Distribuidora
 
-O Cliente Titular deverá informar ou fornecer as informações:
+A Distribuidora deverá informar ou fornecer as informações:
 
  (Razão social, CNPJ, responsável, endereço e telefone)
 
@@ -28,6 +28,31 @@ O Cliente Titular deverá informar ou fornecer as informações:
 
 * Passos >> Cadastros >> Manter Reserva
 
-O sistema Titular deverá informar ou fornecer as informações:
+O sistema e o cliente deverá informar ou fornecer as informações:
 
 (Código Filme, número de inscrição do cliente, data e hora e tipo item)
+
+
+***
+
+### Para efetuar Locação ou Devolução
+
+* Passos >> Cadastros >> Manter Reserva
+
+O sistema deverá buscar ou fornecer as informações:
+
+(Número de inscrição do cliente, tipo de item, data de locação e devolução, valor,  multa e forma de pagamento)
+
+
+***
+
+
+### Para efetuar Cadastro de Filmes
+
+* Passos >> Cadastros >> Manter Filmes
+
+O sistema ou Distribuidora deverá informar ou fornecer as informações:
+
+(Código do Filme, Titulo Original, Titulo português, direção, gênero, tipo, países, ano, duração, distribuidora, sinopse)
+
+
