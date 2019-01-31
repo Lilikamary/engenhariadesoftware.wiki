@@ -13,4 +13,21 @@ Para os dependente serão necessários:
 
 ***
 
+### Para efetuar o Cadastro de Distribuidora 
 
+* Passos >> Cadastros >> Manter Distribuidora
+
+O Cliente Titular deverá informar ou fornecer as informações:
+
+ (Razão social, CNPJ, responsável, endereço e telefone)
+
+
+***
+
+### Para efetuar Reserva
+
+* Passos >> Cadastros >> Manter Reserva
+
+O sistema Titular deverá informar ou fornecer as informações:
+
+(Código Filme, número de inscrição do cliente, data e hora e tipo item)
