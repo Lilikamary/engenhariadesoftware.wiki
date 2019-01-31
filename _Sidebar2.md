@@ -10,6 +10,8 @@
 
 -[21/01/2019](https://github.com/Lilikamary/engenhariadesoftware/wiki/Ata-da-Reuni%C3%A3o-do-dia-21-01-2019)
 
+-[30/01/2019](https://github.com/Lilikamary/engenhariadesoftware/wiki/Ata-da-Reuni%C3%A3o-do-dia-30-01-2019)
+
 # 
 **SPRINTS**
 
