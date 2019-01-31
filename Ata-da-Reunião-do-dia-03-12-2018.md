@@ -1,7 +1,7 @@
 ### **Ata de reunião**
 
 **Data:** 03/12/2018 <br>
-**Ferramenta de comunicação:** Hangout e WhatsApp <br>
+**Ferramenta de comunicação:** WhatsApp <br>
 **Horário de Início:** 22:00hs (Horário de Brasília) <br>
 **Horário de Término:** 23:17hs (Horário de Brasília) <br>
 
