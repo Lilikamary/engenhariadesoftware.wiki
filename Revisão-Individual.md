@@ -4,7 +4,7 @@ Membros:
 
 ##  Rafaela Helena Santos [rhs] [Scrum Master]
 
-* Ponto de Vista: ...
+* O projeto em si foi bem desafiador no meu ponto de vista, pois como não sou da área de desenvolvimento, tenho pouco contato com as ferramentas que precisamos utilizar. A nossa escolha em misturar a metodologia Scrum com Kanban foi bem assertiva. Primeiramente tive que familiarizar com github e depois tudo foi ficando mais fácil. Era possível verificar rapidamente a situação do trabalho. Todas as tarefas necessárias estão expostas a todos, permitindo melhor comunicação e maior integração. Outra dificuldade que encontrei foi em marcar reuniões, por mais que fossem reuniões rápidas e pragmáticas, a equipe não possuía uma agenda compatível, a logística da equipe dificultou um pouco na interação, mas não atrapalhou, pois definimos bem os papéis o que ajudou bastante. Gostei muito de realizar esse projeto e tenho pra mim que contribui bastante para minha vida profissional.
 
 ## Rogério Mangabeira Vicente de Aquino [rmva] [Dev Team]
 
