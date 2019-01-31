@@ -14,7 +14,7 @@ Hibernate foi framework utilizado para fazer o mapeamento objeto-relacional escr
 
 * Bibliotecas
 
-Utilizadas bibliotecas para autenticação e etc..
+Utilizadas bibliotecas para interface do usuário Java PrimeFaces.
 
 * Repositórios de gerenciamento de versões e mudanças
 
