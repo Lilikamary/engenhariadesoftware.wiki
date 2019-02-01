@@ -1,7 +1,7 @@
 ###  Elicitação das características da aplicação
 Elicitação das características da aplicação foi feito com base na solicitação do cliente. A partir destes requisitos fornecidos pelo cliente se obteve dados necessários para construção do sistema e o desenvolvimento do projeto.
 
-### O Software tem como funcionalidade:
+### O Software tem como funcionalidades:
 
 * Realizar cadastros de clientes
 
