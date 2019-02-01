@@ -1,8 +1,13 @@
 Análise e Projeto do sistema a ser desenvolvido:
+https://github.com/Lilikamary/engenhariadesoftware/blob/master/casos%20de%20uso/locacao.png
 
-- especificações de casos de uso (para os mais 15% mais complexos). (FALTA FAZER)
+### Especificações de casos de uso 
 
-Segue abaixo os diagramas para apoiar o projeto:
+- Locação de Filmes
+
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Diagramas%20Banco%20de%20Dados/DER%20(2).png)
+
+### Segue abaixo os diagramas para apoiar o projeto:
 
 DER
 
