@@ -71,3 +71,19 @@
 - [Readme](https://github.com/Lilikamary/engenhariadesoftware/blob/master/README.md)
 
 
+# 
+**OUTROS DOCS**
+
+- [Product Backlog](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Product%20Backlog%20-%20Funcionalidades%20do%20Sistema.pdf)
+
+- [Doc de Requisitos](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Documenta%C3%A7%C3%A3o%20do%20Projeto/Documento%20de%20Requisitos.docx)
+
+- [Prototipação de Telas](https://github.com/Lilikamary/engenhariadesoftware/tree/master/Prototipa%C3%A7%C3%A3o%20de%20Telas)
+
+- [Capacitação](https://github.com/Lilikamary/engenhariadesoftware/tree/master/Capacita%C3%A7%C3%A3o)
+
+- [Atributos de Qualidade](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Documenta%C3%A7%C3%A3o%20do%20Projeto/Atributos%20de%20Qualidade)
+
+- [Diagramas](https://github.com/Lilikamary/engenhariadesoftware/tree/master/Diagramas%20Banco%20de%20Dados)
+
+
