@@ -43,8 +43,24 @@ Cenário: <br>
 
 DER
 
+Modelo Entidade Relacionamento
+O Modelo Entidade Relacionamento (também chamado Modelo ER, ou simplesmente MER), como o nome sugere, é um modelo conceitual utilizado na Engenharia de Software para descrever os objetos (entidades) envolvidos em um domínio de negócios, com suas características (atributos) e como elas se relacionam entre si (relacionamentos)(RODRIGUES,2014).
+
+Segue abaixo o DER do sistema de Vídeo Locadora Imperial:
+
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Diagramas%20Banco%20de%20Dados/DER%20(2).png)
 
 Diagrama Lógico
 
+Compreende uma descrição das estruturas que serão armazenadas no banco e que resulta numa representação gráfica dos dados de uma maneira lógica, inclusive nomeando os componentes e ações que exercem uns sobre os outros(LOPES,2012).
+
+Segue abaixo o diagrama lógico do sistema de Vídeo Locadora Imperial:
+
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Diagramas%20Banco%20de%20Dados/Diagrama_logico.png)
+
+Referências
+RODRIGUES, Joel Modelo Entidade Relacionamento (MER) e Diagrama Entidade-Relacionamento (DER). 2014. Disponível em: https://www.devmedia.com.br/modelo-entidade-relacionamento-mer-e-diagrama-entidade-relacionamento-der/14332> Acesso em: 05/02/2019
+
+
+LOPES, Abraão. Modelo Conceitual, Lógico e Físico,
+Entidade-Relacionamento. 2012 Disponível em: <http://docente.ifrn.edu.br/abrahaolopes/semestre-2012.1/4.401.1m-banco-de-dados/slides-modelo-conceitual-fisico-logico-er> Acesso em: 05/02/2019
