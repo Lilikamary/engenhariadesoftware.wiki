@@ -5,7 +5,7 @@ Backlog Locação
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backloglocacao.png)
 - Locação de Filmes
 
-![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/casos%20de%20uso/locacao.png)
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/casos%20de%20uso/locacao2.png)
 
 Nome da Use Case: Locação de Filmes (Item)<br>
 Ator(es): Funcionário ou usuário<br>
