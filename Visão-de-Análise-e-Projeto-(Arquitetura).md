@@ -9,11 +9,11 @@ Backlog Locação
 
 Nome da Use Case: Locação de Filmes (Item)<br>
 Ator(es): Funcionário ou usuário<br>
-Descrição: Durante a locação o cliente poderá solicitar a inclusão de item (Filme).<br>
+Descrição: Durante a locação o cliente poderá solicitar a inclusão de item.<br>
 Cenário: <br>
-- O Cliente (Titular ou Dependente) informa qual filme (Item) deseja locar<br>
-- O Funcionário ou usuário realizar a busca pelo Filme (Item) e incluir, caso esteja disponível<br>
-- O Funcionário ou usuário poderá incluir mais de um filme (Item), caso cliente (Titular ou Dependente) deseje<br>
+- O Cliente (Titular ou Dependente) informa qual item ou itens deseja locar<br>
+- O Funcionário ou usuário realizar a busca pelo item e incluir, caso esteja disponível<br>
+- O Funcionário ou usuário poderá incluir mais de um item, caso cliente (Titular ou Dependente) deseje<br>
 - O Funcionário após inclusão poderá finaliza a locação<br>
 
 ### Segue abaixo os diagramas para apoiar o projeto:
