@@ -9,12 +9,10 @@ Backlog Locação
 
 Nome da Use Case: Busca Item<br>
 Ator(es): Funcionário ou usuário<br>
-Descrição: Durante a locação o cliente poderá solicitar a inclusão de item.<br>
+Descrição: Durante a locação o cliente poderá solicitar a busca de um item.<br>
 Cenário: <br>
-- O Cliente (Titular ou Dependente) informa qual item ou itens deseja locar<br>
-- O Funcionário ou usuário realizar a busca pelo item e incluir, caso esteja disponível<br>
-- O Funcionário ou usuário poderá incluir mais de um item, caso cliente (Titular ou Dependente) deseje<br>
-- O Funcionário após inclusão poderá finaliza a locação<br>
+- O Funcionário ou usuário realizar a busca pelo item por vários informações<br>
+- O Funcionário ou usuário poderá incluir, excluir ou alterar, caso deseje<br>
 
 
 Nome da Use Case: Incluir Item<br>
@@ -37,12 +35,9 @@ Cenário: <br>
 
 Nome da Use Case: Excluir Item<br>
 Ator(es): Funcionário ou usuário<br>
-Descrição: Durante a locação o cliente poderá solicitar a inclusão de item.<br>
+Descrição: Durante a locação o cliente poderá solicitar a exclusão de item ou mais itens.<br>
 Cenário: <br>
-- O Cliente (Titular ou Dependente) informa qual item ou itens deseja locar<br>
-- O Funcionário ou usuário realizar a busca pelo item e incluir, caso esteja disponível<br>
-- O Funcionário ou usuário poderá incluir mais de um item, caso cliente (Titular ou Dependente) deseje<br>
-- O Funcionário após inclusão poderá finaliza a locação<br>
+- O Funcionário ou usuário irá selecionar o item ou itens que desejar excluir<br>
 
 ### Segue abaixo os diagramas para apoiar o projeto:
 
