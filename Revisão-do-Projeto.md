@@ -1,16 +1,22 @@
-(FALTA)
+
 ## -Descrição do processo de desenvolvimento, principais problemas e tomadas de decisão em relação ao projeto. 
 
-Para gerenciamento de equipe utilizamos a Metodologia Scrum, sendo o trabalho dividido em iterações ou sprints, definindo os papéis de cada membro da Equipe e atribuindo as suas tarefas para cada sprint. 
+Para gerenciamento de equipe utilizamos a Metodologia Scrum, sendo o trabalho dividido em iterações ou sprints, definindo os papéis de cada membro da Equipe e atribuindo as suas tarefas para cada sprint. Utilizamos alguns softwares como BrModelo para criação dos diagramas e Astah profissional para caso de uso. Também foi utilizado o googleDrive para compartilhar arquivos e organizar o documentos do projeto. Na parte de documentação dividimos em partes o que foi pedido. Sendo desenvolvido nas ferramenta do Github (Wiki), além do googledocs para colaboração e revisão dos documentos.
 
-Problemas:
+Desenvolvimento foi utilizada a Linguagem programação Java e hospedagem no servidor do Instituto Federal de Mato Grosso, atendendo os requisitos do usuários, através das users store e os backlogs, implementando as funcionalidades do sistema e realizando testes de BDD e TDD.
 
-Tomada de decisões:
+Tivemos diversas reuniões com registros de ata para decidir, ver pendências e ter um acompanhamento do projeto, foi feito uma documentação (post mortem) ao final de cada sprints com resumo do que foi feito e o seria planejamento para o próximo. Definimos o que seria incluídos no final de cada sprint até o seu término do projeto.
+
+Problemas e tomada de Decisões
+
+Durante o início do projeto tivemos dificuldade como seria o na prática a Metodologia Scrum, tivemos que estudar e analisar, logo iniciamos definindo os papeis de cada membro da equipe por afinidade e conhecimento. Após isso, tivemos problema como seria o andamento das nossas reuniões, após alguns testes com algumas ferramenta de videoconferência, por questões de conectividade não deu certo, decidimos então realizar as reuniões via whatsapp, através da participação dos membros por meio de envio de áudio, textos e outros. 
+
+Tivemos o uso do GitHub para compartilhar com os membros informações e desenvolvimento do projeto, no qual também fizemos um estudo da ferramenta
+
+
 
 ## -Atribuição das atividades e técnicas de gerenciamento, monitoramento e controle.
 
-Como atividade fora atribuidas:
+Como atividade foi atribuídas conforme a experiencia, conhecimento do membro da equipe, tivemos um grupo responsável pela documentação, implementações e uma pessoa na programação do sistema. Documentação foi divididas em partes, que pode ser observada pela rastreabilidade do GitHub, assim como programação foi também separadas em etapas e criados os sprints dentro do modelo Scrum. 
 
-Como foi feito o gerenciamento (Git Hub- Kan ban):
-
-Monitoramento e controle:
+O Gerenciamento, Monitoramento e controle foi feito o gerenciamento (Git Hub- Kan ban), onde pode realizar a organização do projeto e desenvolvimento por etapas: o DO que seria o que tinha que fazer, o DOING o que estaria fazendo e o DONE o que foi finalizado ou concluído. Também criamos abas com backlogs, e o que seria entregue no final do sprint. 
