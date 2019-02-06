@@ -58,7 +58,7 @@ Segue abaixo o diagrama lógico do sistema de Vídeo Locadora Imperial:
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Diagramas%20Banco%20de%20Dados/Diagrama_logico.png)
 
-**Referências Bibliográficas **
+** Referências Bibliográficas 
 
 RODRIGUES, Joel Modelo Entidade Relacionamento (MER) e Diagrama Entidade-Relacionamento (DER). 2014. Disponível em: https://www.devmedia.com.br/modelo-entidade-relacionamento-mer-e-diagrama-entidade-relacionamento-der/14332> Acesso em: 05/02/2019
 
