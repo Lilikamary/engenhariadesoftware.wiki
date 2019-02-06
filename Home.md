@@ -5,11 +5,13 @@ Disciplina de Engenharia de Software do CIN - MPROF
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/telawiki.png)
 
 * Justificativa do projeto
+
 Numa organização atualmente é fundamental o uso de um sistema de informação, sendo capaz de gerar valor para a mesma, assim como automatizar processos e realizar atividades fundamentais para registros e gerência da organização. Sendo assim, o projeto de desenvolvimento de um software para Vídeo Locadora Imperial é imprescindível a utilização dos princípios da Engenharia de Software.
 
 Conforme os requisitos da Vídeo Locadora Imperial foi possível a realização de um projeto de software, afim de atender as necessidade do cliente e que possa está contribuindo para o seu processo de informatização e desenvolvimento.
 
 * Descrição do Produto
+
 Trata-se de um sistema de informação com a finalidade de apoiar atividades realizada numa Vídeo Locadora, como empréstimos e devolução de itens e reserva de filmes. Conforme os requisitos do cliente o sistema de Vídeo Locadora poderá realizar algumas funcionalidades como consultas, gerenciar clientes, registrar pagamentos, cadastrar fornecedores e entre outras.
 
 Especificaçõs dos membros da Equipe:
