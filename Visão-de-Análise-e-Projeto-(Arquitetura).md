@@ -1,43 +1,32 @@
 ### Especificações de casos de uso 
 
-Locação de filme
-
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backloglocacao.png)
 - Locação de Filmes
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/casos%20de%20uso/locacao2.png)
 
 Nome da Use Case: Busca Item<br>
-Ator: Funcionário<br>
+Ator: Atendente<br>
 Descrição: Durante a locação o cliente poderá solicitar a busca de um item.<br>
 Cenário: <br>
-- O Funcionário realiza a busca pelo filme por várias informações<br>
-- O Funcionário ou usuário poderá incluir, excluir ou alterar, caso deseje<br>
+- O atendente realiza a busca pelo filme por várias informações<br>
+- O atendente poderá incluir o item na locação<br>
 
 
 Nome da Use Case: Incluir Item<br>
-Ator(es): Funcionário ou usuário<br>
+Ator: atendente<br>
 Descrição: Durante a locação o cliente poderá solicitar a inclusão de item.<br>
 Cenário: <br>
 - O Cliente (Titular ou Dependente) informa qual item ou itens deseja locar<br>
-- O Funcionário ou usuário realizar a busca pelo item e incluir, caso esteja disponível<br>
-- O Funcionário ou usuário poderá incluir mais de um item, caso cliente (Titular ou Dependente) deseje<br>
-- O Funcionário após inclusão poderá finaliza a locação<br>
-
-Nome da Use Case: Alterar Item<br>
-Ator(es): Funcionário ou usuário<br>
-Descrição: Durante a locação o cliente poderá solicitar a inclusão de item.<br>
-Cenário: <br>
-- O Cliente (Titular ou Dependente) informa qual item ou itens deseja locar<br>
-- O Funcionário ou usuário realizar a busca pelo item e incluir, caso esteja disponível<br>
-- O Funcionário ou usuário poderá incluir mais de um item, caso cliente (Titular ou Dependente) deseje<br>
-- O Funcionário após inclusão poderá finaliza a locação<br>
+- O atendente realiza a busca pelo item e inclui, caso esteja disponível<br>
+- O atendente poderá incluir mais de um item, caso o cliente (Titular ou Dependente) deseje<br>
+- O atendente, após inclusão, poderá finalizar a locação<br>
 
 Nome da Use Case: Excluir Item<br>
-Ator(es): Funcionário ou usuário<br>
-Descrição: Durante a locação o cliente poderá solicitar a exclusão de item ou mais itens.<br>
+Ator: atendente<br>
+Descrição: Durante a locação o cliente poderá solicitar a exclusão de um ou mais itens.<br>
 Cenário: <br>
-- O Funcionário ou usuário irá selecionar o item ou itens que desejar excluir<br>
+- O atendente irá selecionar o item ou itens que o cliente deseja excluir<br>
 
 ### Segue abaixo os diagramas para apoiar o projeto:
 
