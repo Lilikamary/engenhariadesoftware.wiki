@@ -3,41 +3,69 @@ Elicitação das características da aplicação foi feito com base na solicita�
 
 ### O Software tem como funcionalidades:
 
-* Realizar cadastros de clientes
+* Cadastrar cliente
 
-Permitir o armazenamento das informações de seus clientes para que o mesmo possa efetuar operações ou movimentações na Vídeo Locadora.
+Permitir o armazenamento das informações de seus clientes e dependentes para que possam efetuar reservas, locações e devoluções.
 
-* Realizar cadastros de Filmes
+* Cadastrar Filmes
 
-Permitir o armazenamento das informações de seus Filmes a serem disponibilizados para seus clientes.
+Armazenar as informações de Filmes a serem disponibilizados para os clientes.
 
-* Realizar cadastros de Itens
+* Cadastrar Itens
 
-Permitir o armazenamento das informações dos itens da vídeo Locadora.
+Permitir o armazenamento das informações dos itens pertencentes aos filmes.
 
-* Realizar cadastros de Distribuidoras
+* Cadastrar Distribuidora
 
-Permitir o armazenamento das informações de suas distribuidoras de Filmes, assim garantido um acervo de itens para ser disponibilizados aos seus clientes.
+Permitir o armazenamento das informações das distribuidoras que fornecem os filmes, para posterior consulta e atualização dos dados.
 
-* Realizar cadastros de Reservas
+* Cadastrar Reserva
 
-Permitir o armazenamento informações de reservas de seus acervos, gerenciando as solicitações e desejos de locação de seus clientes.
+Quando houver item disponível para reserva, permitir o armazenamento informações de reservas de seus acervos, gerenciando as solicitações e desejos de locação de seus clientes.
 
-* Realizar o Controle de contratos de locação
+* Registrar locação
 
-A vídeo locadora poderá realizar o controle dos contratos de locações de seus clientes, com o acompanhamento de quais filmes ou itens foram alugados e quando serão retornados.
+Permitir o controle e armazenamento da locação realizada e gerenciar a saída de itens para controle do acervo da locadora.
+
+* Registrar devolução
+
+Permitir o controle e armazenamento da devolução realizada e gerenciar a entrada de itens para controle do acervo da locadora.
 
 * Realizar o controle financeiro
 
-O sistema possibilita o controle financeiro de todos os pagamentos efetuados pelo seus clientes, sendo possível armazenar informações dados financeiro de seus clientes e suas movimentações.
+O sistema possibilita o controle financeiro de todos os pagamentos efetuados pelos clientes, sendo possível armazenar informações como: valor, tipo de pagamento realizado, cobrança de multa e a garantia que o pagamento será realizado na locação ou na devolução do filme.
 
-* Realizar a Geração de relatório
+* Diferenciar o valor da locação de acordo com o tipo de filme
 
-O sistema permite gerar relatórios gerenciais para acompanhamento dos clientes e dos contratos, auxiliando no gerenciamento financeiro e controle dos processos.
+O sistema deve alterar o valor da locação de acordo com o tipo de filme se lançamento ou catálogo.
+
+* Alterar valor e prazo de locações
+
+O sistema deve possibilitar a alteração do valor e prazo de locações de acordo com a política da empresa.
+
+* Expirar reserva
+
+A reserva expira quando passadas mais de 24h de sua comunicação com o cliente através de e-mail.
+
+* Impedir reservas e locações para clientes inadimplentes
+
+Clientes inadimplentes não podem efetuar locações ou reservas.
+
+* Controle de acesso
+
+O sistema deve controlar o acesso as funcionalidades do sistema de acordo com cada perfil informado.
+
+* Utilizar dispositivo de leitura de código de barras
+
+Para agilizar o atendimento ao cliente.
+
+* Realizar pagamento com cartão de crédito
+
+Permitir que o cliente possa realizar o pagamento com cartão de crédito.
 
 * Realizar consultas 
 
-O usuário do sistema poderá efetuar consultar dos cadastros, locações, movimentações financeiras e entre outras informações.
+O cliente ou o atendente da locadora poderão efetuar consultas com o uso do auto completar, evitando a digitalização desnecessária de informações.
 
 ### Diferenciais:
 
