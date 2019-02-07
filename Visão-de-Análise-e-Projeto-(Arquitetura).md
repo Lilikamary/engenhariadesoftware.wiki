@@ -1,6 +1,6 @@
 ### Especificações de casos de uso 
 
-Backlog Locação
+Locação de filme
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backloglocacao.png)
 - Locação de Filmes
@@ -8,10 +8,10 @@ Backlog Locação
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/casos%20de%20uso/locacao2.png)
 
 Nome da Use Case: Busca Item<br>
-Ator(es): Funcionário ou usuário<br>
+Ator: Funcionário<br>
 Descrição: Durante a locação o cliente poderá solicitar a busca de um item.<br>
 Cenário: <br>
-- O Funcionário ou usuário realizar a busca pelo item por vários informações<br>
+- O Funcionário realiza a busca pelo filme por várias informações<br>
 - O Funcionário ou usuário poderá incluir, excluir ou alterar, caso deseje<br>
 
 
