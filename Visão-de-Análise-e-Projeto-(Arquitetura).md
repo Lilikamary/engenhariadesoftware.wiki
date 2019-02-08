@@ -5,7 +5,7 @@
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backloglocacao.png)
 - Locação de Itens (Filmes)
 
-![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/casos%20de%20uso/locacao.png)
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/locacao.png)
 
 Nome da Use Case: Busca Item<br>
 Ator: Atendente<br>
