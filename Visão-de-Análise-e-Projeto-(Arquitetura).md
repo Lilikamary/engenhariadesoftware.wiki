@@ -33,7 +33,10 @@ Cenário: <br>
 ### User Store - Devolução
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backlogdevolucao.png)
+
 - Devolução de Itens (Filmes)
+
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/devolucao.png)
 
 ### Segue abaixo os diagramas para apoiar o projeto:
 
