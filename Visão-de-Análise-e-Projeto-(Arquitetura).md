@@ -1,5 +1,7 @@
 ### Especificações de casos de uso 
 
+- User Store - Locação
+
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backloglocacao.png)
 - Locação de Itens (Filmes)
 
@@ -27,6 +29,11 @@ Ator: atendente<br>
 Descrição: Durante a locação o cliente poderá solicitar a exclusão de um ou mais itens.<br>
 Cenário: <br>
 - O atendente irá selecionar o item ou itens que o cliente deseja excluir<br>
+
+- User Store - Devolução
+
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backdevolucao.png)
+- Devolução de Itens (Filmes)
 
 ### Segue abaixo os diagramas para apoiar o projeto:
 
