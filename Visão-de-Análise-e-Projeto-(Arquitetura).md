@@ -1,6 +1,6 @@
 ### Especificações de casos de uso 
 
-- User Store - Locação
+###  User Store - Locação
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backloglocacao.png)
 - Locação de Itens (Filmes)
@@ -30,14 +30,14 @@ Descrição: Durante a locação o cliente poderá solicitar a exclusão de um o
 Cenário: <br>
 - O atendente irá selecionar o item ou itens que o cliente deseja excluir<br>
 
-- User Store - Devolução
+### User Store - Devolução
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backdevolucao.png)
 - Devolução de Itens (Filmes)
 
 ### Segue abaixo os diagramas para apoiar o projeto:
 
-DER
+### DER
 
 Modelo Entidade Relacionamento
 O Modelo Entidade Relacionamento (também chamado Modelo ER, ou simplesmente MER), como o nome sugere, é um modelo conceitual utilizado na Engenharia de Software para descrever os objetos (entidades) envolvidos em um domínio de negócios, com suas características (atributos) e como elas se relacionam entre si (relacionamentos)(RODRIGUES,2014).
@@ -46,7 +46,7 @@ Segue abaixo o DER do sistema de Vídeo Locadora Imperial:
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Diagramas%20Banco%20de%20Dados/DER%20(2).png)
 
-Diagrama Lógico
+### Diagrama Lógico
 
 Compreende uma descrição das estruturas que serão armazenadas no banco e que resulta numa representação gráfica dos dados de uma maneira lógica, inclusive nomeando os componentes e ações que exercem uns sobre os outros(LOPES,2012).
 
