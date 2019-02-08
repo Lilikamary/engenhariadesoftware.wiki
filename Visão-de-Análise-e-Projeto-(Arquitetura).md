@@ -1,7 +1,7 @@
 ### Especificações de casos de uso 
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backloglocacao.png)
-- Locação de Filmes
+- Locação de Itens (Filmes)
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/casos%20de%20uso/locacao2.png)
 
