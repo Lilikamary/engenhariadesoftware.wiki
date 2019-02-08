@@ -16,7 +16,12 @@ Membros:
 
 ## Mônica Auricélia Oliveira Santana [maos2] [Product Owner]
 
-* Ponto de Vista: ...
+* A primeira dificuldade enfrentada pela equipe foi a divisão das tarefas do projeto, pois teríamos que quebrar em partes menores algo que, ao meu ver, era bastante extenso principalmente a parte de documentação. Solucionamos o problema dividindo a equipe em duas partes: uma responsável pela documentação e outra pelo desenvolvimento do sistema.
+Outra dificuldade encontrada foi a não familiaridade com Scrum por parte da equipe causando paradas no início do projeto para alinhar os conhecimentos a respeito da técnica.
+Nossa equipe tem a particularidade de que apenas um membro da equipe possuía experiência na área de desenvolvimento, o restante sendo da área de infraestrutura. 
+A comunicação entre a equipe foi, na minha opinião, o maior gargalho do projeto. Devido a distância e incompatibilidade de agenda, era difícil marcar uma reunião onde todos pudessem participar ou até mesmo uma comunicação individual.
+Ressalto que, apesar das dificuldades enfrentadas, o projeto foi de grande aprendizado contribuindo para um riquíssimo aprendizado.
+
 
 ## Lilian Maria Gonçalves [lmg] [Dev Team]
 
