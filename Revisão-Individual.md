@@ -24,4 +24,4 @@ Membros:
 
 ## Leonardo Navarro F. Freire [lnff] [Dev Team]
 
-* Ponto de Vista: ...
+* Acredito que dentre todas as dificuldades encontradas durante o desenvolvimento da atividade, o “tempo” foi um dos mais difíceis de mensurar, logo a experiência da equipe na área de desenvolvimento de software, deixa uma pouco a desejar, devido a área de atuação profissional de cada um, dificultando a atividade de estabelecer prazos para etapas de desenvolvimento, mas que de toda maneira nos serviram de ensinamentos..
