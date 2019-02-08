@@ -8,7 +8,7 @@ Membros:
 
 ## Rogério Mangabeira Vicente de Aquino [rmva] [Dev Team]
 
-* Ponto de Vista: ...
+* A experiências vivida na prática durante o desenvolvimento da atividade da disciplina de engenharia de software, tornou-se um dos principais instrumentos para refletir sobre a necessidade constante dos estudos. As descobertas dos requisitos que funcionaram ou que não funcionaram durante a implementação das atividades permitem pensar sobre o que se fez e sobre o que se pode melhorar. Apesar de desafiador, é o desenvolvimento de práticas que possibilitam o amadurecimento enquanto pessoa, estudante ou profissional.
 
 ## Osmario de Carvalho Santos Filho [ocsf] [Dev Team]
 
