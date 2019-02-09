@@ -2,10 +2,10 @@
 
 ###  User Store - Locação
 
-![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backloglocacao.png)
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/wiki-imagens/backloglocacao.png)
 - Locação de Itens (Filmes)
 
-![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/locacao.png)
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/wiki-imagens/locacao.png)
 
 Nome da Use Case: Busca Item<br>
 Ator: Atendente<br>
@@ -32,11 +32,11 @@ Cenário: <br>
 
 ### User Store - Devolução
 
-![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/backlogdevolucao.png)
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/wiki-imagens/backlogdevolucao.png)
 
 - Devolução de Itens (Filmes)
 
-![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/devolucao.png)
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/wiki-imagens/devolucao.png)
 
 ### Segue abaixo os diagramas para apoiar o projeto:
 
