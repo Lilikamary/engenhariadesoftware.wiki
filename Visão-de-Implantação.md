@@ -1,5 +1,7 @@
 ## -Visão e instruções de implantação do sistema.
 
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/wiki-imagens/codigos.png)
+
 Foi utilizado uma máquina virtual no servidor do Instituto Federal MT, descricao da maquina e serviços rodando... (FALTA)
 
 ## -Um release notes com os erros, falhas e etc.
