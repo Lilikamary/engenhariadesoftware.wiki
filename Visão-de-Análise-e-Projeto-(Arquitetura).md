@@ -11,24 +11,32 @@ Nome da Use Case: Busca Item<br>
 Ator: Atendente<br>
 Descrição: Durante a locação o cliente poderá solicitar a busca de um item.<br>
 Cenário: <br>
-- O atendente realiza a busca pelo filme por várias informações<br>
-- O atendente poderá incluir o item na locação<br>
-
+- O cliente informa o Filme que deseja locar;<br>
+- O atendente realiza a busca pelo Item (Dvd, Blu-ray) do filme disponível;<br>
+- O atendente após achar o Item daquele filme poderá realizar a inclusão. <br>
 
 Nome da Use Case: Incluir Item<br>
 Ator: atendente<br>
 Descrição: Durante a locação o cliente poderá solicitar a inclusão de item.<br>
 Cenário: <br>
-- O Cliente (Titular ou Dependente) informa qual item ou itens deseja locar<br>
-- O atendente realiza a busca pelo item e inclui, caso esteja disponível<br>
-- O atendente poderá incluir mais de um item, caso o cliente (Titular ou Dependente) deseje<br>
+- O Cliente informa qual filme deseja locar;<br>
+- O atendente realiza a busca pelo item daquele filme escolhido, e incluir caso esteja disponível;<br>
+- O atendente poderá incluir mais de um item, caso o cliente deseje;<br>
 - O atendente, após inclusão, poderá finalizar a locação<br>
+
+Nome da Use Case: Alterar Item<br>
+Ator: atendente<br>
+Descrição: Durante a locação o cliente poderá realizar alteração de itens.<br>
+Cenário: <br>
+- O Cliente informa qual filme deseja alterar;<br>
+- O atendente realiza a busca pelo item daquele filme escolhido, e realizar alteração;<br>
+- O atendente, após alteração, poderá finalizar a locação<br>
 
 Nome da Use Case: Excluir Item<br>
 Ator: atendente<br>
 Descrição: Durante a locação o cliente poderá solicitar a exclusão de um ou mais itens.<br>
 Cenário: <br>
-- O atendente irá selecionar o item ou itens que o cliente deseja excluir<br>
+- O atendente poderá realizar a buscar ou selecionar o item ou itens do filme que o cliente deseja excluir<.br>
 
 ### User Store - Devolução
 
@@ -37,6 +45,14 @@ Cenário: <br>
 - Devolução de Itens (Filmes)
 
 ![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/wiki-imagens/devolucao.png)
+
+Nome da Use Case: Devolução Item ou itens<br>
+Ator: atendente<br>
+Descrição: O atendente poderá realizar a devolução do item ou itens<br>
+Cenário: <br>
+- O Cliente devolve o item ou itens;<br>
+- O atendente realiza a busca da locação feita pelo cliente;<br>
+- O atendente após localizar ou buscar, verifica se existe algum atraso, caso sim, solicita o cliente efetuar pagamento pelo atraso, caso contrário, o atendente dar baixa nos itens e finaliza a devolução.
 
 ### Segue abaixo os diagramas para apoiar o projeto:
 
