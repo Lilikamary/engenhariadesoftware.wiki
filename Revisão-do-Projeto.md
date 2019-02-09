@@ -9,10 +9,14 @@ Tivemos diversas reuniões com registros de ata para decidir, ver pendências e 
 
 No desenvolvimento do projeto foi utilizada a ferramenta Netbeans como IDE, bem como JSF e banco de dados Postgresql.  A escolha do Netbeans devido sua facilidade no desenvolvimento.
 Porém apesar disto, verificou-se que a alteração do código gerado pela ferramenta causava algumas inconsistências e isto fez com que o desenvolvimento atrasasse.
+
 Como o membro escolhido para fazer o desenvolvimento, tinha capacitação inicial em JSF e Postgresql utilizando Eclipse, mudou-se a ferramenta justamente para se ter maior agilidade e reaproveitamento de aplicações utilizadas nas capacitações realizadas.
+
 Uma das primeiras dificuldades é a falta de experiência em desenvolver uma aplicação do início ao fim, visto que por mais que foi feito investimento em capacitação ao longo da vida profissional, nunca tinha sido feito o desenvolvimento de uma aplicação, mas sim coisas pontuais de manutenção e criação de módulos pequenos, em aplicações desktop com ferramentas case (não havia a necessidade de criação de telas, códigos dos CRUDs - Create/Read/Update/Delete).
-	Uma dificuldade encontrada foi acertar a versão das bibliotecas, visto que devido a incompatibilidade entre as ferramentas utilizadas - principalmente relacionada a versão do JAVA, que ocasionou um refazimento do projeto de forma demasiada.
-	Com auxílio de outros desenvolvedores, tutoriais e vídeo-aulas, conseguiu chegar a uma configuração que o projeto finalmente conseguiu sair do papel.
+
+Uma dificuldade encontrada foi acertar a versão das bibliotecas, visto que devido a incompatibilidade entre as ferramentas utilizadas - principalmente relacionada a versão do JAVA, que ocasionou um refazimento do projeto de forma demasiada.
+
+Com auxílio de outros desenvolvedores, tutoriais e vídeo-aulas, conseguiu chegar a uma configuração que o projeto finalmente conseguiu sair do papel.
 
 * Problemas e tomada de Decisões
 
