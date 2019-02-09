@@ -7,11 +7,19 @@ Desenvolvimento foi utilizada a Linguagem programação Java e hospedagem no ser
 
 Tivemos diversas reuniões com registros de ata para decidir, ver pendências e ter um acompanhamento do projeto, foi feito uma documentação (post mortem) ao final de cada sprints com resumo do que foi feito e o seria planejamento para o próximo. Definimos o que seria incluídos no final de cada sprint até o seu término do projeto.
 
+No desenvolvimento do projeto foi utilizada a ferramenta Netbeans como IDE, bem como JSF e banco de dados Postgresql.  A escolha do Netbeans devido sua facilidade no desenvolvimento.
+Porém apesar disto, verificou-se que a alteração do código gerado pela ferramenta causava algumas inconsistências e isto fez com que o desenvolvimento atrasasse.
+Como o membro escolhido para fazer o desenvolvimento, tinha capacitação inicial em JSF e Postgresql utilizando Eclipse, mudou-se a ferramenta justamente para se ter maior agilidade e reaproveitamento de aplicações utilizadas nas capacitações realizadas.
+Uma das primeiras dificuldades é a falta de experiência em desenvolver uma aplicação do início ao fim, visto que por mais que foi feito investimento em capacitação ao longo da vida profissional, nunca tinha sido feito o desenvolvimento de uma aplicação, mas sim coisas pontuais de manutenção e criação de módulos pequenos, em aplicações desktop com ferramentas case (não havia a necessidade de criação de telas, códigos dos CRUDs - Create/Read/Update/Delete).
+	Uma dificuldade encontrada foi acertar a versão das bibliotecas, visto que devido a incompatibilidade entre as ferramentas utilizadas - principalmente relacionada a versão do JAVA, que ocasionou um refazimento do projeto de forma demasiada.
+	Com auxílio de outros desenvolvedores, tutoriais e vídeo-aulas, conseguiu chegar a uma configuração que o projeto finalmente conseguiu sair do papel.
+
 * Problemas e tomada de Decisões
 
 Durante o início do projeto tivemos dificuldade como seria o na prática a Metodologia Scrum, tivemos que estudar e analisar, logo iniciamos definindo os papeis de cada membro da equipe por afinidade e conhecimento. Após isso, tivemos problema como seria o andamento das nossas reuniões, após alguns testes com algumas ferramenta de videoconferência, por questões de conectividade não deu certo, decidimos então realizar as reuniões via whatsapp, através da participação dos membros por meio de envio de áudio, textos e outros. 
 
 Tivemos o uso do GitHub para compartilhar com os membros informações e desenvolvimento do projeto, no qual também fizemos um estudo da ferramenta para sua utilização. Erramos em alguns processo no inicio da sua utilização, mas logo começamos a entender o seu funcionamento. No desenvolvimento dos documentos começamos a utilizar word e enviando arquivos para github, mas vimos a necessidade de realizar alterações nestes documentos e logo utilizamos o wiki para realizar a documentação, as revisões e leitura dos arquivos. Na abertura e fechamento dos issues, além das atribuição, classificação foram no inicio difícil de entender o seu uso, mas em seguida fizemos todo processo por ele, após entender o seu uso.
+
 
 
 ## -Atribuição das atividades e técnicas de gerenciamento, monitoramento e controle.
