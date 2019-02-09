@@ -2,19 +2,19 @@
 
 * Ferramentas de desenvolvimento
 
-Como ferramentas de desenvolvimento teve o Netbeans, hibernate e etc...
+Como ferramentas de desenvolvimento teve a IDE Netbeans, JSF, Eclipse Mars, Tomcat 9.0
 
 * Linguagem utilizada
 
-Java foi a linguagem que foi utilizada no desenvolvimento do projeto.
+JAVA: Versão 1.8_201
 
 * Banco de dados
 
-Hibernate foi framework utilizado para fazer o mapeamento objeto-relacional escrito na linguagem Java mais o banco de dados PostgreSQL.
+Postgresql: versão 11 no servidor e 9.6 para desenvolvimento.
 
 * Bibliotecas
 
-Utilizadas bibliotecas para interface do usuário Java PrimeFaces.
+Java PrimeFaces
 
 * Repositórios de gerenciamento de versões e mudanças
 
@@ -22,6 +22,12 @@ GitHub é uma plataforma de hospedagem de código-fonte  com controle de versão
 
 * Servidores de implantação
 
-Foi Utilizado o ambiente computacional do Instituto Federal para hospedagem do sistema.
+Foi Utilizado o ambiente computacional do Instituto Federal de Mato Grosso para hospedagem do sistema.
+
+Servidor com as seguintes configurações:
+IDE: Eclipse Mars
+JAVA: Versão 1.8_201
+Tomcat: 9.0
+Postgresql: versão 11 no servidor e 9.6 para desenvolvimento.
 
 
