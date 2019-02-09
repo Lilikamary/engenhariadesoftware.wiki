@@ -6,8 +6,11 @@ O projeto da Vídeo Locadora Imperial foi implantado em um servidor localizado n
 
 ## -Um release notes com os erros, falhas e etc.
 
-Durante o desenvolvimento do projeto foram encontrados erros, incompatibilidades e dificuldades,sendo descritas logo em seguida: erro de persistência de relacionamento, servidor não realizando inserção no banco que para consertar teve que ser ajustada a versão e a senha para parar com os problemas do banco. Alguns códigos gerado pela ferramenta Netbeans causava inconsistências, assim foi feito os ajustes para corrigir.  Dificuldade também em acertar versão das bibliotecas para não haver incompatibilidade entre as ferramentas.
+Durante o desenvolvimento do projeto foram encontrados erros, incompatibilidades e dificuldades,sendo descritas logo em seguida: erro de persistência de relacionamento, servidor não realizando inserção no banco que para consertar teve que ser ajustada a versão e a senha para parar com os problemas do banco.
+
+Alguns códigos gerado pela ferramenta Netbeans causava inconsistências, assim foi feito os ajustes para corrigir.  Dificuldade também em acertar versão das bibliotecas para não haver incompatibilidade entre as ferramentas.
 Tive dificuldade em implantar o sistema plataforma Heroku, por isso foi escolhido a implantação no servidor do Instituto Federal de Mato Grosso.
+
 
 ## - Site onde ele está implantado 
 
