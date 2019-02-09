@@ -36,7 +36,7 @@ Nome da Use Case: Excluir Item<br>
 Ator: atendente<br>
 Descrição: Durante a locação o cliente poderá solicitar a exclusão de um ou mais itens.<br>
 Cenário: <br>
-- O atendente poderá realizar a buscar ou selecionar o item ou itens do filme que o cliente deseja excluir<.br>
+- O atendente poderá realizar a buscar ou selecionar o item ou itens do filme que o cliente deseja excluir<br>
 
 ### User Store - Devolução
 
