@@ -3,7 +3,9 @@
 
 Para gerenciamento de equipe utilizamos a Metodologia Scrum, sendo o trabalho dividido em iterações ou sprints, definindo os papéis de cada membro da Equipe e atribuindo as suas tarefas para cada sprint. Utilizamos alguns softwares como BrModelo para criação dos diagramas, Pencil na prototipação de telas e Astah profissional para caso de uso. Também foi utilizado o googleDrive para compartilhar arquivos e organizar o documentos do projeto. Na parte de documentação dividimos em partes o que foi pedido. Sendo desenvolvido nas ferramenta do Github (Wiki), além do googledocs para colaboração e revisão dos documentos.
 
-Desenvolvimento foi utilizada a Linguagem programação Java e hospedagem no servidor do Instituto Federal de Mato Grosso, atendendo os requisitos do usuários, através das users store e os backlogs, implementando as funcionalidades do sistema e realizando testes de BDD e TDD.
+O desenvolvimento da aplicação começou com a determinação de qual IDE, linguagem, banco de dados, sempre respeitando os requisitos do cliente.
+
+Desenvolvimento foi utilizada a Linguagem programação Java e hospedagem no servidor do Instituto Federal de Mato Grosso, atendendo os requisitos do usuários, através das users store e os backlogs, com a prototipação de telas, implementando as funcionalidades do sistema e realizando testes de BDD e TDD até a entrega dos artefatos.
 
 Tivemos diversas reuniões com registros de ata para decidir, ver pendências e ter um acompanhamento do projeto, foi feito uma documentação (post mortem) ao final de cada sprints com resumo do que foi feito e o seria planejamento para o próximo. Definimos o que seria incluídos no final de cada sprint até o seu término do projeto.
 
