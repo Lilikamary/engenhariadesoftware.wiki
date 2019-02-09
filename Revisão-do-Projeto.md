@@ -1,7 +1,7 @@
 
 ## -Descrição do processo de desenvolvimento, principais problemas e tomadas de decisão em relação ao projeto. 
 
-Para gerenciamento de equipe utilizamos a Metodologia Scrum, sendo o trabalho dividido em iterações ou sprints, definindo os papéis de cada membro da Equipe e atribuindo as suas tarefas para cada sprint. Utilizamos alguns softwares como BrModelo para criação dos diagramas e Astah profissional para caso de uso. Também foi utilizado o googleDrive para compartilhar arquivos e organizar o documentos do projeto. Na parte de documentação dividimos em partes o que foi pedido. Sendo desenvolvido nas ferramenta do Github (Wiki), além do googledocs para colaboração e revisão dos documentos.
+Para gerenciamento de equipe utilizamos a Metodologia Scrum, sendo o trabalho dividido em iterações ou sprints, definindo os papéis de cada membro da Equipe e atribuindo as suas tarefas para cada sprint. Utilizamos alguns softwares como BrModelo para criação dos diagramas, Pencil na prototipação de telas e Astah profissional para caso de uso. Também foi utilizado o googleDrive para compartilhar arquivos e organizar o documentos do projeto. Na parte de documentação dividimos em partes o que foi pedido. Sendo desenvolvido nas ferramenta do Github (Wiki), além do googledocs para colaboração e revisão dos documentos.
 
 Desenvolvimento foi utilizada a Linguagem programação Java e hospedagem no servidor do Instituto Federal de Mato Grosso, atendendo os requisitos do usuários, através das users store e os backlogs, implementando as funcionalidades do sistema e realizando testes de BDD e TDD.
 
