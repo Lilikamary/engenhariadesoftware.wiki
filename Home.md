@@ -2,7 +2,7 @@
 #
 Disciplina de Engenharia de Software do CIN - MPROF
 # 
-![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/imagens/telawiki.png)
+![](https://github.com/Lilikamary/engenhariadesoftware/blob/master/wiki-imagens/telasistema.png)
 
 * Justificativa do projeto
 
