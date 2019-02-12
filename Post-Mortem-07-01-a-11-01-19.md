@@ -24,6 +24,12 @@
 
 * Fazer testes BDD das funcionalidades entregues [maos2]
 
+* Entrega dos artefatos [lmg]
+
+* Entrega Documentação [Equipe Docs]
+
+* Testes (BDD + TDD) [maos2] [lmg]
+
 * Atualização do Post Mortem [ocsf]
 
 ### As lições aprendidas 
