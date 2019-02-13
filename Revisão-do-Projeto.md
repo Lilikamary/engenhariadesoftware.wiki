@@ -14,9 +14,10 @@ Porém apesar disto, verificou-se que a alteração do código gerado pela ferra
 
 Como o membro escolhido para fazer o desenvolvimento, tinha capacitação inicial em JSF e Postgresql utilizando Eclipse, mudou-se a ferramenta justamente para se ter maior agilidade e reaproveitamento de aplicações utilizadas nas capacitações realizadas.
 
-Uma das primeiras dificuldades é a falta de experiência em desenvolver uma aplicação do início ao fim, visto que por mais que foi feito investimento em capacitação ao longo da vida profissional, nunca tinha sido feito o desenvolvimento de uma aplicação, mas sim coisas pontuais de manutenção e criação de módulos pequenos, em aplicações desktop com ferramentas case (não havia a necessidade de criação de telas, códigos dos CRUDs - Create/Read/Update/Delete).
+Baseado nas capacitações feitas, foi utilizado as aplicações utilizadas nas capacitações (capacitação feita em 2014/2015 na TDS Tecnologia em Cuiabá-MT) e feita a reutilização das classes bases para construção das Classes de Entidade, Service, DAO, Bean e as janelas apresentadas no formato XHTML utilizando PrimeFaces. A reutilização auxilia na confecção das janelas (utilização de template para construção das janelas) e as estruturas das classes, tornou mais ágil o desenvolvimento, visto que a base das classes ficam a mesma, alterando apenas os objetos que serão trabalhados.
 
-Uma dificuldade encontrada foi acertar a versão das bibliotecas, visto que devido a incompatibilidade entre as ferramentas utilizadas - principalmente relacionada a versão do JAVA, que ocasionou um refazimento do projeto de forma demasiada.
+Uma dos grandes problemas foi acertar a versão das bibliotecas, visto que devido a incompatibilidade entre as ferramentas utilizadas - principalmente relacionada a versão do JAVA, que ocasionou um refazimento do projeto de forma demasiada. Quando se acertava o versionamento das bibliotecas do JSF, ocorria a incompatibilidade com as bibliotecas do Hibernate.
+
 
 Com auxílio de outros desenvolvedores, tutoriais e vídeo-aulas, conseguiu chegar a uma configuração que o projeto finalmente conseguiu sair do papel.
 
