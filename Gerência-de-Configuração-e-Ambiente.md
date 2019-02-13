@@ -2,7 +2,7 @@
 
 * Ferramentas de desenvolvimento
 
-Como ferramentas de desenvolvimento teve a IDE Netbeans, JSF, Eclipse Mars, Tomcat 9.0
+Como ferramentas de desenvolvimento teve a IDE Netbeans, JSF, Eclipse Mars, Maven, Tomcat 9.0
 
 * Linguagem utilizada
 
@@ -11,10 +11,11 @@ JAVA: Versão 1.8_201
 * Banco de dados
 
 Postgresql: versão 11 no servidor e 9.6 para desenvolvimento.
+JDBC para persistência no banco.
 
 * Bibliotecas
 
-Java PrimeFaces
+Java PrimeFaces, JSF 
 
 * Repositórios de gerenciamento de versões e mudanças
 
