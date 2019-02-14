@@ -10,7 +10,7 @@ Meta do sprint (14/01 a 14/02/2019)
 
 * Alteração do Diagrama do Banco de Dados [maos2]
 
-* Entrega dos artefatos [lmg]
+* Entrega dos artefatos [Dev team]
 
 * Entrega Documentação do projeto [Equipe Docs]
 
