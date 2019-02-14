@@ -25,9 +25,9 @@
 
 -[[24/12/2018] a [28/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(24-12-a-28-12-18))
 
--[[07/01/2018] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(07-01-a-11-01-19))
+-[[07/01/2019] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(07-01-a-11-01-19))
 
--[[14/01/2018] a [14/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(07-01-a-11-01-19))
+-[[14/01/2019] a [14/02/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(07-01-a-11-01-19))
 
 
 # 
@@ -41,7 +41,7 @@
 
 -[[24/12/2018] a [28/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem-24-12-a-28-12-18)
 
--[[07/01/2018] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem-07-01-a-11-01-19)
+-[[07/01/2019] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Post-Mortem-07-01-a-11-01-19)
 
 # 
 **RELATÓRIO FINAL**
