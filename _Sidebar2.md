@@ -69,7 +69,7 @@
 
 - [Códigos](https://github.com/Lilikamary/engenhariadesoftware/tree/master/Desenvolvimento/videolocadoraeng)
 
-- [Manual de Uso](https://github.com/Lilikamary/engenhariadesoftware/tree/master/Manual%20de%20uso)
+- [Manual de Uso](https://github.com/Lilikamary/engenhariadesoftware/blob/master/Manual%20de%20uso/MANUAL%20DE%20USU%C3%81RIO.pdf)
 
 - [Vídeos](https://github.com/Lilikamary/engenhariadesoftware/tree/master/Video)
 
