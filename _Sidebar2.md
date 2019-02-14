@@ -62,11 +62,9 @@
 
 - [Códigos](https://github.com/Lilikamary/engenhariadesoftware/tree/master/Desenvolvimento/videolocadoraeng)
 
-- Testes BDD
-
-- Teste TDD
-
 - Manual de Uso
+
+- Vídeos
 
 - [Readme](https://github.com/Lilikamary/engenhariadesoftware/blob/master/README.md)
 
