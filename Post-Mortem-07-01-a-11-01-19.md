@@ -30,6 +30,8 @@
 
 * Testes (BDD + TDD) [maos2] [lmg]
 
+* Manual de uso + vídeo do sistema [lnff]
+
 * Atualização do Post Mortem [ocsf]
 
 ### As lições aprendidas 
