@@ -12,6 +12,8 @@
 
 -[30/01/2019](https://github.com/Lilikamary/engenhariadesoftware/wiki/Ata-da-Reuni%C3%A3o-do-dia-30-01-2019)
 
+-[13/02/2019](https://github.com/Lilikamary/engenhariadesoftware/wiki/Ata-de-reuni%C3%A3o-13-02-2019)
+
 # 
 **SPRINTS**
 
@@ -24,6 +26,8 @@
 -[[24/12/2018] a [28/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(24-12-a-28-12-18))
 
 -[[07/01/2018] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(07-01-a-11-01-19))
+
+-[[14/01/2018] a [14/01/2019]]
 
 # 
 **POST MORTEM**
