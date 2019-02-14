@@ -15,7 +15,7 @@ JDBC para persistência no banco.
 
 * Bibliotecas
 
-Java PrimeFaces, JSF 
+Java PrimeFaces, JSF, XHTML e JDBC
 
 * Repositórios de gerenciamento de versões e mudanças
 
