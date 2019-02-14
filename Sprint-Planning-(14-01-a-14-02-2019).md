@@ -10,8 +10,6 @@ Meta do sprint (14/01 a 14/02/2019)
 
 * Alteração do Diagrama do Banco de Dados [maos2]
 
-* Fazer testes BDD das funcionalidades entregues [maos2]
-
 * Entrega dos artefatos [lmg]
 
 * Entrega Documentação do projeto [Equipe Docs]
@@ -20,15 +18,15 @@ Meta do sprint (14/01 a 14/02/2019)
 
 * Manual de uso + vídeo do sistema [lnff] [rmva]
 
-* Teste (TDD+BDD)
+* Teste (TDD+BDD) [lmg] [maos2]
 
-* Fazer o cadastro de pagamentos
+* Fazer o cadastro de pagamentos [lmg]
 
-* Fazer o cadastro de locações
+* Fazer o cadastro de locações [lmg]
 
-* Cadastro de Tipos Pagamentos e tipos de Mídia
+* Cadastro de Tipos Pagamentos e tipos de Mídia [lmg]
 
-* Criação dos campos de relacionamento
+* Criação dos campos de relacionamento [lmg]
 
 
 
