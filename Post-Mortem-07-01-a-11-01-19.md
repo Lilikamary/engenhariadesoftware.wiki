@@ -30,7 +30,7 @@
 
 * Testes (BDD + TDD) [maos2] [lmg]
 
-* Manual de uso + vídeo do sistema [lnff]
+* Manual de uso + vídeo do sistema [lnff] [rmva]
 
 * Atualização do Post Mortem [ocsf]
 
