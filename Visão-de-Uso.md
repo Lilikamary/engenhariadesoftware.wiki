@@ -46,20 +46,6 @@ A Distribuidora deverá informar ou fornecer as informações:
 
 ***
 
-### Ponto de Vista do Cliente
-
-### Para efetuar Reserva
-
-* Passos >> Reserva >> Reserva
-
-O sistema e o cliente deverá informar ou fornecer as informações:
-
-(Código Filme, número de inscrição do cliente, data e hora e tipo item)
-
-
-***
-
-### Ponto de Vista do Gerente / Funcionário
 
 ### Para efetuar Locação ou Devolução
 
@@ -115,3 +101,16 @@ O gerente ou funcionário vai registrar o cadastro precisa que das seguintes inf
 O gerente ou funcionário vai registrar o tipo de pagamento e precisa que o usuario informe as seguintes informações:
 
 (Tipo de Pagamento)
+
+### Ponto de Vista do Cliente
+
+### Para efetuar Reserva
+
+* Passos >> Reserva >> Reserva
+
+O sistema e o cliente deverá informar ou fornecer as informações:
+
+(Código Filme, número de inscrição do cliente, data e hora e tipo item)
+
+
+***
