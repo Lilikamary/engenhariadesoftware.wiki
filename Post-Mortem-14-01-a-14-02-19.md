@@ -22,4 +22,4 @@
 Ficaram pendentes algumas funcionalidades da aplicação, sendo realizado Testes somente no que foi entregue.
 
 ### As lições aprendidas 
-* Neste sprint foi a que mais exigiu da equipe em termos de tarefas, conhecimento e aprendizado, e que os membros da equipe se empenharam para que fosse entregue o que foi proposto pelo projeto. Mesmo com as dificuldades, erros e pendências foram importante para agregar na experiência em engenharia de software.
+* Neste sprint foi a que mais exigiu da equipe em termos de tarefas, conhecimento e consequentemente ajudou a aprimorar o nosso aprendizado, e que os membros da equipe se empenharam para que fosse entregue o que foi proposto pelo projeto. Mesmo com as dificuldades, erros e pendências foram importante para agregar na experiência em engenharia de software.
