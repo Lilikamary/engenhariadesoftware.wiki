@@ -23,7 +23,10 @@ Membros:
 
 ## Lilian Maria Gonçalves [lmg] [Dev Team]
 
-* Uma das primeiras dificuldades é a falta de experiência em desenvolver uma aplicação do início ao fim, visto que por mais que foi feito investimento em capacitação ao longo da vida profissional, nunca tinha sido feito o desenvolvimento de uma aplicação, mas sim coisas pontuais de manutenção e criação de módulos pequenos, em aplicações desktop com ferramentas case (não havia a necessidade de criação de telas, códigos dos CRUDs).
+* O maior aprendizado foi a questão de desenvolver uma aplicação do zero até a entrega do cliente. A primeira experiência obtida foi a determinação de qual IDE, linguagem, banco de dados, sempre respeitando os requisitos do cliente.
+A outra experiência foi tentar utilizar ferramentas, que exigiu uma capacitação autodidata e que nem sempre dá os resultados esperados suficientes para cumprir os prazos estabelecidos, sendo necessário sempre se basear nos conhecimentos já adquiridos antes em capacitações.
+Outro aprendizado foi a incompatibilidade entre as bibliotecas que causou um grande desgaste mental e físico e que a falta de experiência refletiu nesta hora.  Mesmo com auxilio de outras pessoas, não foi alcançado o resultado esperado.
+Ou seja, foi aplicada todas as disciplinas foram aplicadas em um ambiente de produção real, onde foi observada que as capacitações que fazemos no mercado não nos preparam de forma completa e o trabalho em grupo - com contato com a comunidade e/ou auxiliado por pessoas de maior experiência é fundamental para o andamento de projetos que temos no dia a dia.
 
 ## Leonardo Navarro F. Freire [lnff] [Dev Team]
 
