@@ -18,15 +18,6 @@ Acompanhamento do sprint do projeto Vídeo Locadora.
 
 **Decisões e Compromissos:**
 
-Lilian: Demonstração do que está se fazendo na codificação - IDE utilizada, Banco, interface.
+* Lilian: Demonstrar a codificação do sistema- IDE utilizada, Banco, interface.
 
-Ficou decidido que todos iriam colocar o que estavam fazendo no backlog para apresentação para o cliente neste semana.
-
-Funções no projeto: <br>
-* Mônica (Product Owner) <br>
-* Rafaela (Scrum Master) <br>
-* Osmário (Time) <br>
-* Lilian (Time) <br>
-* Leonardo (Time) <br>
-* Rogério (Time) <br>
-
+* Todos os membros da equipe devem colocar o que estão fazendo no Doing para apresentação ao cliente na semana (14 a 18/01/2019).
