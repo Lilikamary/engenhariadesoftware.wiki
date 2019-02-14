@@ -27,7 +27,8 @@
 
 -[[07/01/2018] a [11/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(07-01-a-11-01-19))
 
-- [[14/01/2018] a [14/01/2019]]
+-[[14/01/2018] a [14/01/2019]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(07-01-a-11-01-19))
+
 
 # 
 **POST MORTEM**
