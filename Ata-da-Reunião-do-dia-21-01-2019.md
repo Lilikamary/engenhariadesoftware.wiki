@@ -14,7 +14,7 @@ Participantes:
 
 Pauta:
 
-* Planejamento dos próximo sprint;
+* Planejamento da próxima sprint;
 * Revisão do andamento do projeto;
 * Atribuições de novas atividades;
 * Acompanhamento da codificação do sistema;
