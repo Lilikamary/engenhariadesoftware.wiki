@@ -125,3 +125,5 @@ O cliente e o sistema deverá buscar ou fornecer as informações:
 
 
 ***
+Manual do uso disponível no link abaixo:
+clique aqui (https://github.com/Lilikamary/engenhariadesoftware/blob/master/Manual%20de%20uso/MANUAL%20DE%20USU%C3%81RIO.pdf)
