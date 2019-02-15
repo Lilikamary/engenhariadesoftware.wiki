@@ -18,3 +18,7 @@ Pauta:
 * Revisão do andamento do projeto;
 * Atribuições de novas atividades;
 * Acompanhamento da codificação do sistema;
+
+
+
+
