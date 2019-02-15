@@ -24,7 +24,6 @@ Definição de funções e tarefas no projeto Vídeo Locadora.
 * Equipe de desenvolvimento: Lilian e Mônica;
 * Responsável pela codificação e os testes TDD: Lilian;
 * Responsável pela elaboração do Product backlog, diagramas do Banco de dados e testes BDD: Mônica;
-* Haverá uma reunião no dia 11/12/2018 para definir o que entra na próxima sprint.
 
 Funções no projeto: <br>
 * Mônica (Product Owner) <br>
