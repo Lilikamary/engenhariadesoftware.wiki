@@ -1,4 +1,4 @@
-### Meta do sprint (03/12 a 07/12/19)
+### Meta do sprint (17/12 a 28/12/18)
 
 * Sincronizar o Netbeans com o GIT HUB; [lmg]
 
