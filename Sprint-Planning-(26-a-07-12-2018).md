@@ -1,4 +1,4 @@
-### Meta do sprint (26/11 a 30/11/18)
+### Meta do sprint (26/11 a 07/12/18)
 
 * Documentar o checklist do projeto com responsáveis; [Scrum Team];
 
