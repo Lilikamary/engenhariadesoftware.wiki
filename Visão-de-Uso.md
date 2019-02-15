@@ -14,11 +14,7 @@ O Cliente Titular deverá informar ou fornecer as informações:
 
 * Passos >> Cadastro >> Dependente
 
-O Cliente Titular deverá informar ou fornecer as informações:
-
- (Nome, Cpf, Data de Nascimento, Email, sexo, Endereço, telefone residencial, telefone comercial, local de trabalho)  
-
-Para os dependente serão necessários: 
+O Cliente Dependente deverá informar ou fornecer as informações:
 
 (Nome, tipo, email, selecionar cliente)
 
