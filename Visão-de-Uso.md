@@ -20,16 +20,6 @@ O Cliente Dependente deverá informar ou fornecer as informações:
 
 ***
 
-### Para efetuar o Cadastro de Distribuidora 
-
-* Passos >> Cadastro >> Distribuidora
-
-A Distribuidora deverá informar ou fornecer as informações:
-
- (Razão social, CNPJ, responsável, endereço e telefone)
-
-
-***
 
 ### Para efetuar o Cadastro de Distribuidora 
 
