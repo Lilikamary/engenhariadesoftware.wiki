@@ -1,7 +1,19 @@
 
 ## -Descrição do processo de desenvolvimento, principais problemas e tomadas de decisão em relação ao projeto. 
 
-Para gerenciamento de equipe utilizamos a Metodologia Scrum, sendo o trabalho dividido em iterações ou sprints, definindo os papéis de cada membro da Equipe e atribuindo as suas tarefas para cada sprint. Utilizamos alguns softwares como BrModelo para criação dos diagramas, Pencil na prototipação de telas e Astah profissional para caso de uso. Também foi utilizado o googleDrive para compartilhar arquivos e organizar o documentos do projeto. Na parte de documentação dividimos em partes o que foi pedido. Sendo desenvolvido nas ferramenta do Github (Wiki), além do googledocs para colaboração e revisão dos documentos.
+Para o desenvolvimento do projeto utilizamos a metodologia ágil XP e para o gerenciamento de equipe utilizamos a Metodologia Scrum, sendo o trabalho dividido em iterações ou sprints, definindo os papéis de cada membro da Equipe e atribuindo as suas tarefas para cada sprint. Utilizamos alguns softwares como BrModelo para criação dos diagramas, Pencil na prototipação de telas e Astah profissional para caso de uso. Também foi utilizado o googleDrive para compartilhar arquivos e organizar o documentos do projeto. Na parte de documentação dividimos em partes o que foi pedido. Sendo desenvolvido nas ferramenta do Github (Wiki), além do googledocs para colaboração e revisão dos documentos.
+
+Processos de desenvolvimento rápido de software são projetados para criar software útil rapidamente. Geralmente, eles são processos iterativos nos quais a especificação, o projeto, o desenvolvimento e o teste são intercalados. O software não é desenvolvido e disponibilizado integralmente, mas em uma série de incrementos e, cada incremento inclui uma nova funcionalidade do sistema (SOMMERVILLE, 2007). 
+
+Com a utilização da metodologia ágil XP e Scrum no projeto é possível reduzir o prazo de entrega e permitir um melhor acompanhamento das atividades realizadas pela equipe. Nosso projeto foi desenvolvido com vários segmentos ou série de incrementos, afim de entregar as funcionalidades, após teste intercalados. 
+
+Para Beck (2008), a XP é uma maneira leve, eficiente, de baixo risco, flexível, previsível, científica e divertida de desenvolver software. Tem, como principais diferenças em relação às outras metodologias, o feedback contínuo, derivado dos ciclos curtos e a abordagem Incremental de planejamento, que gera rapidamente um plano geral que vai evoluir com o decorrer do projeto. 
+
+No decorrer do projeto foi encontrada muitas dificuldade para seguir a linha da metodologia XP, mas devido ao curto prazo para o seu desenvolvimento foi possível observar e entender a importância destas metodologias na aplicação neste projeto. 
+
+O Scrum fornece uma maneira para que as equipes trabalhem juntas para desenvolver um produto. O desenvolvimento de produtos, utilizando Scrum, ocorre em pequenos pedaços, com cada peça sobre peças criadas anteriormente. A construção de uma peça pequena de cada vez estimula a criatividade e permite que as equipes correspondam ao feedback e mudança, para construir exatamente e somente o que é necessário (SCRUM.ORG, 2015). 
+
+Com a metodologia Scrum inserida no projeto tornou mais fácil o gerenciamento e cronograma das atividades a serem desenvolvidas e quais membro da equipe iria realizar, tendo transparência do andamento do projeto e para melhor envolvimento da equipe, através das reuniões, o entendimento dos processos por toda equipe e tornando a sua execução mais participativa. A Equipe teve dificuldade no inicio de entender o modelo, após alguns testes e estudos foi capaz de manusear a ferramenta do GitHub como apoio da metodologia.
 
 O desenvolvimento da aplicação começou com a determinação de qual IDE, linguagem, banco de dados, sempre respeitando os requisitos do cliente.
 
@@ -36,3 +48,9 @@ Na abertura e fechamento dos issues, além das atribuição, classificação for
 Como atividade foi atribuídas conforme a experiencia, conhecimento do membro da equipe, tivemos um grupo responsável pela documentação, implementações e uma pessoa na programação do sistema. Documentação foi divididas em partes, que pode ser observada pela rastreabilidade do GitHub, assim como programação foi também separadas em etapas e criados os sprints dentro do modelo Scrum. 
 
 O Gerenciamento, Monitoramento e controle foi feito o gerenciamento (Git Hub- Kan ban), onde pode realizar a organização do projeto e desenvolvimento por etapas: o DO que seria o que tinha que fazer, o DOING o que estaria fazendo e o DONE o que foi finalizado ou concluído. Também criamos abas com backlogs, e o que seria entregue no final do sprint. 
+
+BECK, K. (2008) Programação Extrema (XP) Explicada. Porto Alegre: Bookman. 
+
+SCRUM.ORG. (2015) What is Scrum? Disponível em: <https://www.scrum.org> Acessado 5 de Fevereiro de 2019. 
+
+SOMMERVILLE, I. (2007) Engenharia de Software. 8. ed. São Paulo: Pearson Addison Wesley. 
