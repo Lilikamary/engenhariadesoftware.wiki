@@ -20,4 +20,4 @@ Acompanhamento do sprint do projeto Vídeo Locadora.
 
 * Lilian: Demonstrar a codificação do sistema- IDE utilizada, Banco, interface.
 
-* Todos os membros da equipe devem colocar o que estão fazendo no Doing para apresentação ao cliente na semana (14 a 18/01/2019).
+* Todos os membros da equipe devem colocar o que estão fazendo no Doing para apresentação ao cliente na semana (14 a 18/12/2018).
