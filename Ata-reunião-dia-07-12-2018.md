@@ -1,6 +1,6 @@
 ### **Ata de reunião**
 
-**Data:** 11/12/2018 <br>
+**Data:** 07/12/2018 <br>
 **Ferramenta de comunicação:** WhatsApp <br>
 **Horário de Início:** 21:00hs (Horário de Brasília) <br>
 **Horário de Término:** 22:00hs (Horário de Brasília) <br>
