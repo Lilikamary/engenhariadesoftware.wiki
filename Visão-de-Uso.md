@@ -47,13 +47,24 @@ A Distribuidora deverá informar ou fornecer as informações:
 ***
 
 
-### Para efetuar Locação ou Devolução
+### Para efetuar Locação 
 
-* Passos >> Cadastro >> Locação
+* Passos >> Locação >> Locação
 
-O sistema deverá buscar ou fornecer as informações:
+O Gerente ou Funcionário deverá buscar ou fornecer as informações:
 
 (Número de inscrição do cliente, tipo de item, data de locação e devolução, valor,  multa e forma de pagamento)
+
+
+***
+
+### Para efetuar Pagamento 
+
+* Passos >> Pagamento >> Pagamento
+
+O Gerente ou funcionário vai buscar informações da locação e cliente vai informar as informações de pagamento.
+
+(Locação, tipo de pagamento, valor, valor recebido, troco)
 
 
 ***
@@ -108,7 +119,7 @@ O gerente ou funcionário vai registrar o tipo de pagamento e precisa que o usua
 
 * Passos >> Reserva >> Reserva
 
-O sistema e o cliente deverá informar ou fornecer as informações:
+O cliente e o sistema deverá buscar ou fornecer as informações:
 
 (Código Filme, número de inscrição do cliente, data e hora e tipo item)
 
