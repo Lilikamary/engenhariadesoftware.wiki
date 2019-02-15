@@ -1,10 +1,16 @@
-Ata de reunião
-Data: 13/02/2019
-Ferramenta de comunicação: WhatsApp 
-Horário de Início: 19:30hs (Horário de Brasília) 
-Horário de Término: 20:30hs (Horário de Brasília) 
+Ata de reunião <br>
+Data: 13/02/2019 <br>
+Ferramenta de comunicação: WhatsApp <br>
+Horário de Início: 19:30hs (Horário de Brasília) <br>
+Horário de Término: 20:30hs (Horário de Brasília) <br>
 
-Participantes: Leonardo Navarro Fernandes Freire Lilian Maria Gonçalves Mônica Auricélia Oliveira Santana Osmário de Carvalho Santos Filho Rafaela Helena Santos Rogério Mangabeira Vicente de Aquino
+Participantes: <br>
+Leonardo Navarro Fernandes Freire <br>
+Lilian Maria Gonçalves <br>
+Mônica Auricélia Oliveira Santana <br>
+Osmário de Carvalho Santos Filho <br>
+Rafaela Helena Santos <br>
+Rogério Mangabeira Vicente de Aquino <br>
 
 Pauta: Revisões para término da sprint e finalização do projeto.
 
