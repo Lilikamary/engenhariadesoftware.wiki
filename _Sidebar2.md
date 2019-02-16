@@ -17,7 +17,7 @@
 # 
 **SPRINTS**
 
--[[26/11/2018] a [30/11/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(26-a-30-11-2018))
+-[[26/11/2018] a [30/11/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(26-11-a-30-11-18))
 
 -[[03/12/2018] a [07/12/2018]](https://github.com/Lilikamary/engenhariadesoftware/wiki/Sprint-Planning-(03-a-07-12-2018))
 
