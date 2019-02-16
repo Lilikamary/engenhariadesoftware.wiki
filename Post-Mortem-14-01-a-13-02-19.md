@@ -1,4 +1,4 @@
-### No sprint (14/01 a 14/02/19) estavam planejadas as seguintes tarefas:
+### No sprint (14/01 a 13/02/19) estavam planejadas as seguintes tarefas:
 
 * Configurar Deploy do Heroku [lmg]
 
