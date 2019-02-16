@@ -1,4 +1,4 @@
-Meta do sprint (14/01 a 14/02/2019)
+Meta do sprint (14/01 a 13/02/2019)
 
 * Configurar Deploy do Heroku [lmg]
 
