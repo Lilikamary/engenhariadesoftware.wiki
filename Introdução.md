@@ -8,7 +8,7 @@ ficasse disponível 24 horas por dia aos seus clientes. Disponibilizando rotinas
 cadastro de clientes, reservas, locações, disponibilidade de catálogos. Com isso a
 vídeo locadora Imperial passa a ter mais agilidade nas suas atividades, um maior
 controle sobre seus ativos e disponibilidade das informações.
-Para o desenvolvimento deste sistema foi elaborado um projeto que segue
+<p>Para o desenvolvimento deste sistema foi elaborado um projeto que segue
 as técnicas de engenharia de software (documentação, análise, projeto,
 implementação e implantação), sendo apresentado informações do andamento das
 etapas aos seus stakeholders, reduzindo os riscos e aumentando a satisfação do
