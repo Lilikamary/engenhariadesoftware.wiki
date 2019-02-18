@@ -14,16 +14,16 @@ Durante o desenvolvimento do projeto foram encontrados erros,
 incompatibilidades e dificuldades, tais como: erro de persistência de
 relacionamento, servidor não realizando inserção no banco que para ser
 consertado teve que ser ajustada a versão e a senha.
-Alguns códigos gerados pela ferramenta Netbeans causavam
+<p>Alguns códigos gerados pela ferramenta Netbeans causavam
 inconsistências, sendo feito os ajustes para correção. Dificuldade também em
 acertar versão das bibliotecas para não haver incompatibilidade entre as
 ferramentas.
-Devido o grande desgaste, foi feito uma consulta com outros
+<p>Devido o grande desgaste, foi feito uma consulta com outros
 desenvolvedores (Thiago, Raimundo Fagner e o professor da disciplina - Vinícius
 Garcia) e foi feita a alteração da estrutura do projeto e resolveu-se não se utilizar
 mas o Hibernate e utilizar JDBC para persistência no banco. Além da aplicação
 utilizada na capacitação, foi utilizado o Maven para controle de dependências.
-Não foi utilizado o Heroku, como pretendido anteriormente, devido ainda a
+<p>Não foi utilizado o Heroku, como pretendido anteriormente, devido ainda a
 incompatibilidade de bibliotecas, que ao fazer o build da aplicação no eclipse, ainda
 há problemas de compatibilidade de versionamento do JAVA.
 
