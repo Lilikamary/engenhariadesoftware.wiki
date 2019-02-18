@@ -13,13 +13,13 @@ as técnicas de engenharia de software (documentação, análise, projeto,
 implementação e implantação), sendo apresentado informações do andamento das
 etapas aos seus stakeholders, reduzindo os riscos e aumentando a satisfação do
 cliente.
-A proposta deste sistema é funcionar 24 horas por dia, contendo os
+<p>A proposta deste sistema é funcionar 24 horas por dia, contendo os
 requisitos solicitados pelo cliente, para otimizar os serviços e beneficiar o processo
 de locação, devolução e reservas de filmes com maior rapidez e eficiência. O
 sistema conta com a implantação de um ambiente seguro para manipulação das
 informações, reduzindo custos com retrabalhos e insumos, além de aumentar a
 produtividade com o seu manuseio.
-O projeto é constituído da solução construída de acordo com a proposta e
+<p>O projeto é constituído da solução construída de acordo com a proposta e
 todos os artefatos que a compõem, versionada e compartilhada por meio de um
 repositório no GitHub onde será possível fazer a rastreabilidade do ciclo de vida. O
 relatório técnico final contém a contextualização, escopo, tomadas de decisão,
