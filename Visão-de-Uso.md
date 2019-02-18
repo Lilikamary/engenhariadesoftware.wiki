@@ -2,32 +2,29 @@
 
 ### Para efetuar o Cadastro de Clientes Titular
 
-* Passos >> Cadastro >> Cliente
-
+* Cadastro >> Cliente
 O Cliente Titular deverá informar ou fornecer as informações:
-
- (Nome, Cpf, Data de Nascimento, Email, sexo, Endereço, telefone residencial, telefone comercial, local de trabalho)  
+(Nome, Cpf, Data de Nascimento, e-mail, sexo, Endereço, telefone residencial,
+telefone comercial, local de trabalho)
 
 ***
 
-### Para efetuar o Cadastro de Clientes Dependente
+### Para efetuar o Cadastro de Clientes Dependentes
 
-* Passos >> Cadastro >> Dependente
+* Cadastro >> Dependente
 
 O Cliente Dependente deverá informar ou fornecer as informações:
-
-(Nome, tipo, email, selecionar cliente)
+(Nome, tipo, e-mail, selecionar cliente)
 
 ***
 
 
 ### Para efetuar o Cadastro de Distribuidora 
 
-* Passos >> Cadastro >> Distribuidora
+* Cadastro >> Distribuidora
 
 A Distribuidora deverá informar ou fornecer as informações:
-
- (Razão social, CNPJ, responsável, endereço e telefone)
+(Razão social, CNPJ, responsável, endereço e telefone)
 
 
 ***
@@ -35,21 +32,19 @@ A Distribuidora deverá informar ou fornecer as informações:
 
 ### Para efetuar Locação 
 
-* Passos >> Locação >> Locação
+* Locação >> Locação
 
 O Gerente ou Funcionário deverá buscar ou fornecer as informações:
-
-(Número de inscrição do cliente, tipo de item, data de locação e devolução, valor,  multa e forma de pagamento)
-
+(Número de inscrição do cliente, tipo de item, data de locação e devolução, valor,
+multa e forma de pagamento)
 
 ***
 
 ### Para efetuar Pagamento 
 
-* Passos >> Pagamento >> Pagamento
-
-O Gerente ou funcionário vai buscar informações da locação e cliente vai informar as informações de pagamento.
-
+* Pagamento >> Pagamento
+O Gerente ou funcionário vai buscar informações da locação e cliente vai informar
+as informações de pagamento.
 (Locação, tipo de pagamento, valor, valor recebido, troco)
 
 
@@ -58,21 +53,21 @@ O Gerente ou funcionário vai buscar informações da locação e cliente vai in
 
 ### Para efetuar Cadastro de Filmes
 
-* Passos >> Cadastro >> Filmes
+* Cadastro >> Filmes
 
-O sistema ou Distribuidora deverá informar ou fornecer as informações:
-
-(Código do Filme, Titulo Original, Titulo português, direção, gênero, tipo, países, ano, duração, distribuidora, sinopse)
+O funcionário deverá informar ou fornecer as informações:
+(Código do Filme, Titulo Original, Titulo português, direção, gênero, tipo, países,
+ano, duração, distribuidora, sinopse)
 
 ***
 
 
 ### Para efetuar Cadastro de Endereço
 
-* Passos >> Cadastro >> Endereço
+* Cadastro >> Endereço
 
-O Gerente ou Funcionário para realizar cadastro de endereço dos seus clientes precisa das seguintes informações:
-
+O Gerente ou Funcionário para realizar cadastro de endereço dos seus clientes
+precisa das seguintes informações:
 (Endereço)
 
 
@@ -81,10 +76,9 @@ O Gerente ou Funcionário para realizar cadastro de endereço dos seus clientes 
 
 ### Para efetuar Cadastro de Tipo de Item
 
-* Passos >> Cadastro >> Tipo de Item
-
-O gerente ou funcionário vai registrar o cadastro precisa que das seguintes informações:
-
+* Cadastro >> Tipo de Item
+O gerente ou funcionário para registrar o cadastro precisa que das seguintes
+informações:
 (Tipo de Item)
 
 
@@ -93,20 +87,17 @@ O gerente ou funcionário vai registrar o cadastro precisa que das seguintes inf
 
 ### Para efetuar Cadastro de Tipo de Pagamento
 
-* Passos >> Cadastro >> Tipo Pagamento
-
-O gerente ou funcionário vai registrar o tipo de pagamento e precisa que o usuario informe as seguintes informações:
-
+* Cadastro >> Tipo Pagamento
+O gerente ou funcionário para registrar o tipo de pagamento precisa que o usuário
+informe as seguintes informações:
 (Tipo de Pagamento)
 
 ### Ponto de Vista do Cliente
 
 ### Para efetuar Reserva
 
-* Passos >> Reserva >> Reserva
-
-O cliente e o sistema deverá buscar ou fornecer as informações:
-
+* Reserva >> Reserva
+O cliente e o sistema deveram buscar ou fornecer as informações:
 (Código Filme, número de inscrição do cliente, data e hora e tipo item)
 
 
