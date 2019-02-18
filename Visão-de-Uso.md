@@ -4,6 +4,7 @@
 
 * Cadastro >> Cliente
 O Cliente Titular deverá informar ou fornecer as informações:
+
 (Nome, Cpf, Data de Nascimento, e-mail, sexo, Endereço, telefone residencial,
 telefone comercial, local de trabalho)
 
@@ -14,6 +15,7 @@ telefone comercial, local de trabalho)
 * Cadastro >> Dependente
 
 O Cliente Dependente deverá informar ou fornecer as informações:
+
 (Nome, tipo, e-mail, selecionar cliente)
 
 ***
@@ -24,6 +26,7 @@ O Cliente Dependente deverá informar ou fornecer as informações:
 * Cadastro >> Distribuidora
 
 A Distribuidora deverá informar ou fornecer as informações:
+
 (Razão social, CNPJ, responsável, endereço e telefone)
 
 
@@ -35,6 +38,7 @@ A Distribuidora deverá informar ou fornecer as informações:
 * Locação >> Locação
 
 O Gerente ou Funcionário deverá buscar ou fornecer as informações:
+
 (Número de inscrição do cliente, tipo de item, data de locação e devolução, valor,
 multa e forma de pagamento)
 
@@ -45,6 +49,7 @@ multa e forma de pagamento)
 * Pagamento >> Pagamento
 O Gerente ou funcionário vai buscar informações da locação e cliente vai informar
 as informações de pagamento.
+
 (Locação, tipo de pagamento, valor, valor recebido, troco)
 
 
@@ -56,6 +61,7 @@ as informações de pagamento.
 * Cadastro >> Filmes
 
 O funcionário deverá informar ou fornecer as informações:
+
 (Código do Filme, Titulo Original, Titulo português, direção, gênero, tipo, países,
 ano, duração, distribuidora, sinopse)
 
@@ -68,6 +74,7 @@ ano, duração, distribuidora, sinopse)
 
 O Gerente ou Funcionário para realizar cadastro de endereço dos seus clientes
 precisa das seguintes informações:
+
 (Endereço)
 
 
@@ -79,6 +86,7 @@ precisa das seguintes informações:
 * Cadastro >> Tipo de Item
 O gerente ou funcionário para registrar o cadastro precisa que das seguintes
 informações:
+
 (Tipo de Item)
 
 
@@ -90,6 +98,7 @@ informações:
 * Cadastro >> Tipo Pagamento
 O gerente ou funcionário para registrar o tipo de pagamento precisa que o usuário
 informe as seguintes informações:
+
 (Tipo de Pagamento)
 
 ### Ponto de Vista do Cliente
@@ -98,6 +107,7 @@ informe as seguintes informações:
 
 * Reserva >> Reserva
 O cliente e o sistema deveram buscar ou fornecer as informações:
+
 (Código Filme, número de inscrição do cliente, data e hora e tipo item)
 
 
